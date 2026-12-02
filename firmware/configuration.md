@@ -1,0 +1,103 @@
+# Configuración del firmware
+
+El firmware del dispositivo desFOG implementa un sistema de control digital basado en un microcontrolador ESP32, encargado de gestionar la activación de los estímulos visuales y vibrotáctiles mediante un pulsador.
+
+## 1. Configuración de los pines GPIO
+
+| Componente | Variable | GPIO | Configuración |
+| :--- | :--- | :---: | :--- |
+| Pulsador | PIN_BOTON | 27 | INPUT_PULLUP |
+| Láser de bordes | PIN_BORDES | 25 | OUTPUT |
+| Láser de sombras | PIN_SOMBRAS | 26 | OUTPUT |
+| Motor de vibración 1 | PIN_MOTOR_1 | 32 | OUTPUT |
+| Motor de vibración 2 | PIN_MOTOR_2 | 33 | OUTPUT |
+
+Los pines de salida se encuentran asociados a las etapas de conmutación de los actuadores, cuya implementación se describe en la documentación electrónica del dispositivo.
+
+[Documentación del hardware](../hardware/README.md)
+
+## 2. Parámetros del sistema
+
+| Parámetro | Valor |
+| :--- | :--- |
+| Tiempo de antirrebote | 50 ms |
+| Velocidad de comunicación serie | 115200 baudios |
+| Estado lógico inicial de las salidas | LOW |
+| Estado inicial de lasersEncendidos | false |
+| Modo de activación | Pulsador manual |
+
+## 3. Lectura del pulsador
+
+El pulsador se configura mediante la resistencia pull-up interna del ESP32, manteniendo un estado lógico alto mientras no se encuentra presionado.
+
+Al accionar el pulsador, la entrada digital adquiere un estado lógico bajo.
+
+| Estado del pulsador | Lectura digital |
+| :--- | :---: |
+| Liberado | HIGH |
+| Presionado | LOW |
+
+## 4. Mecanismo de antirrebote
+
+Los pulsadores mecánicos pueden presentar fluctuaciones transitorias en su señal eléctrica durante los cambios de estado.
+
+Para evitar que estas fluctuaciones sean interpretadas como múltiples pulsaciones, se implementa un mecanismo de antirrebote mediante la función millis().
+
+Al detectar un cambio en la lectura del pulsador, se almacena el instante de tiempo correspondiente. El nuevo estado se considera válido cuando la lectura permanece estable durante un intervalo superior a 50 ms.
+
+Esta implementación permite realizar la lectura del pulsador sin utilizar retardos bloqueantes mediante la función delay().
+
+## 5. Lógica de activación
+
+El estado del sistema se almacena mediante la variable booleana lasersEncendidos.
+
+Cada pulsación válida invierte el valor de esta variable, modificando el estado lógico de las cuatro salidas digitales asociadas a los actuadores.
+
+| Estado de la variable | GPIO 25 | GPIO 26 | GPIO 32 | GPIO 33 |
+| :---: | :---: | :---: | :---: | :---: |
+| false | LOW | LOW | LOW | LOW |
+| true | HIGH | HIGH | HIGH | HIGH |
+
+La activación física de los módulos láser y los motores depende de la polaridad de sus respectivas etapas de conmutación.
+
+El firmware contempla una operación complementaria entre los estímulos visuales y vibrotáctiles, según los mensajes definidos para la comunicación serie.
+
+Esta operación debe verificarse considerando la implementación electrónica del prototipo.
+
+## 6. Diagrama de flujo del firmware
+
+```mermaid
+flowchart TD
+    A[Inicio] --> B[Configuracion de GPIO]
+    B --> C[Inicializacion de variables]
+    C --> D[Lectura del pulsador]
+    D --> E{Cambio en la lectura}
+    E -->|Si| F[Actualizar ultimoCambio]
+    E -->|No| G{Tiempo superior a 50 ms}
+    F --> G
+    G -->|No| M[Almacenar lectura actual]
+    G -->|Si| H{Cambio de estado estable}
+    H -->|No| M
+    H -->|Si| I[Actualizar estado del pulsador]
+    I --> J{Pulsador presionado}
+    J -->|No| M
+    J -->|Si| K[Invertir estado del sistema]
+    K --> L[Actualizar salidas y monitor serie]
+    L --> M
+    M --> D
+```
+
+## 7. Comunicación serie
+
+El monitor serie permite identificar las transiciones entre los estados del sistema mediante los siguientes mensajes:
+
+- Lasers ON - Motores OFF
+- Lasers OFF - Motores ON
+
+Estos mensajes representan los estados previstos por el firmware y no corresponden a mediciones directas del funcionamiento de los actuadores.
+
+## 8. Código fuente
+
+El código fuente completo se encuentra disponible en:
+
+[desFOG.ino](./desFOG/desFOG.ino)
