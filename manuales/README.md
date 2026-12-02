@@ -1,4 +1,3 @@
-
 # Documentación técnica
 
 Este directorio reúne la documentación técnica necesaria para comprender, reproducir, operar y mantener el prototipo desFOG.
