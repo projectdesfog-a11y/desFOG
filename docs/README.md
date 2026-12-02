@@ -1,33 +1,37 @@
+
 # Documentación técnica
 
 Este directorio reúne la documentación técnica necesaria para comprender, reproducir, operar y mantener el prototipo desFOG.
 
-Su propósito es facilitar la transferencia del desarrollo a otros equipos de trabajo, proporcionando instrucciones que permitan replicar el dispositivo sin depender directamente de sus desarrolladores originales.
+Su propósito es facilitar la transferencia del desarrollo a otros equipos de trabajo, proporcionando los antecedentes técnicos y procedimientos necesarios para la reproducción del dispositivo.
 
-## Contenido
+## Contenido del directorio
 
-La documentación contempla los siguientes aspectos:
+| Documento | Descripción |
+| :--- | :--- |
+| [architecture.md](./architecture.md) | Arquitectura del sistema y descripción de sus subsistemas. |
+| [operation.md](./operation.md) | Principio de funcionamiento y procedimientos de operación. |
+| [safety.md](./safety.md) | Identificación de riesgos y medidas de mitigación. |
+| [maintenance.md](./maintenance.md) | Mantenimiento preventivo, identificación de fallas y conservación del dispositivo. |
+| assembly.md (pendiente) | Instrucciones de ensamblaje e integración de los componentes. |
 
-### Arquitectura del sistema
+## Documentación complementaria
 
-Descripción del funcionamiento general del dispositivo y de la interacción entre sus subsistemas electrónicos, mecánicos y de control.
+La documentación técnica se complementa con los recursos disponibles en los siguientes directorios:
 
-### Manual de montaje
-
-Instrucciones para el ensamblaje e integración de los componentes del dispositivo.
-
-### Manual de operación
-
-Descripción del procedimiento de encendido, activación, funcionamiento y apagado del prototipo.
-
-### Mantenimiento
-
-Consideraciones para la inspección, conservación y sustitución de componentes.
-
-### Seguridad
-
-Identificación de riesgos asociados al funcionamiento del dispositivo, incluyendo consideraciones de seguridad eléctrica, óptica y mecánica.
+- [Firmware](../firmware/README.md)
+- [Hardware](../hardware/README.md)
+- [Diseño mecánico](../mechanical/README.md)
+- [Verificación y validación](../validation/README.md)
+- [Informe final](../report/README.md)
 
 ## Alcance
 
-La documentación está destinada a la reproducción de un prototipo académico experimental y no constituye un manual de uso clínico de un dispositivo médico certificado.
+La documentación corresponde a un prototipo académico experimental y está destinada a facilitar su reproducción y evaluación técnica.
+
+El dispositivo no cuenta con validación clínica ni certificación como dispositivo médico.
+
+---
+
+[Volver al repositorio principal](../README.md)
+émico experimental y no constituye un manual de uso clínico de un dispositivo médico certificado.
