@@ -48,17 +48,17 @@ flowchart TD
     D --> F[Estímulos vibrotáctiles]
 ```
 
+
 ## Estructura del repositorio
 
 | Directorio | Descripción |
 | :--- | :--- |
-| `firmware/` | Código fuente y programación del microcontrolador. |
-| `hardware/` | Diseño electrónico, esquemáticos y lista de materiales. |
-| `mechanical/` | Diseño mecánico y archivos de fabricación. |
-| `docs/` | Documentación técnica e instrucciones de montaje. |
-| `validation/` | Protocolos de pruebas y resultados experimentales. |
-| `assets/` | Fotografías, diagramas y material audiovisual. |
-| `report/` | Informe final del proyecto. |
+| [`firmware/`](./firmware/) | Código fuente y programación del microcontrolador. |
+| [`hardware/`](./hardware/) | Diseño electrónico, esquemáticos y lista de materiales. |
+| [`mechanical/`](./mechanical/) | Diseño mecánico y archivos de fabricación. |
+| [`docs/`](./docs/) | Documentación técnica e instrucciones de montaje. |
+| [`validation/`](./validation/) | Protocolos de pruebas y resultados experimentales. |
+| [`report/`](./report/) | Informe final del proyecto. |
 
 ## Reproducibilidad
 
