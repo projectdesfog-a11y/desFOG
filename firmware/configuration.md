@@ -4,15 +4,28 @@ El firmware del dispositivo desFOG implementa un sistema de control digital basa
 
 ## 1. Configuración de los pines GPIO
 
-| Componente | Variable | GPIO | Configuración |
+| Componente o subsistema | Variable | GPIO | Configuración |
 | :--- | :--- | :---: | :--- |
 | Pulsador | PIN_BOTON | 27 | INPUT_PULLUP |
-| Láser de bordes | PIN_BORDES | 25 | OUTPUT |
-| Láser de sombras | PIN_SOMBRAS | 26 | OUTPUT |
+| Grupo de láseres de bordes | PIN_BORDES | 25 | OUTPUT |
+| Grupo de láseres de sombras | PIN_SOMBRAS | 26 | OUTPUT |
 | Motor de vibración 1 | PIN_MOTOR_1 | 32 | OUTPUT |
 | Motor de vibración 2 | PIN_MOTOR_2 | 33 | OUTPUT |
 
-Los pines de salida se encuentran asociados a las etapas de conmutación de los actuadores, cuya implementación se describe en la documentación electrónica del dispositivo.
+El sistema de estimulación visual está constituido por
+cuatro módulos láser distribuidos en dos grupos de dos
+módulos, asociados a la proyección de bordes y sombras.
+
+Cada grupo dispone de una señal de control independiente
+proveniente del microcontrolador ESP32.
+
+El sistema de estimulación vibrotáctil está constituido
+por dos motores de vibración, cada uno asociado a una
+salida digital del microcontrolador.
+
+Los pines de salida se encuentran asociados a las etapas
+de conmutación de los actuadores y no proporcionan
+directamente su corriente de alimentación.
 
 [Documentación del hardware](../hardware/README.md)
 
