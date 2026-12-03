@@ -15,7 +15,7 @@ Este directorio contiene el registro fotográfico y audiovisual asociado al desa
 Los registros tienen como propósito complementar la documentación técnica y facilitar la comprensión del proceso de construcción y funcionamiento del prototipo.
 
 <div align="center">
-    <img src="./media/prototipo/Ejemplo_funcionamiento.jpeg" width="400">
+    <img src="prototipo/Ejemplo_funcionamiento.jpeg" width="400">
     <p><i>Prototipo experimental desFOG.</i></p>
 </div>
 
