@@ -141,6 +141,85 @@ Durante la caracterización eléctrica se registró una
 corriente de 29,29 mA en la rama de alimentación de
 uno de los motores de vibración.
 
+## 8. Sistema de alimentación
+
+<div align="center">
+    <img src="./bateria.jpeg" width="500">
+    <p><i>Figura 9. Conector de alimentación del
+    circuito electrónico mediante batería de 9 V.</i></p>
+</div>
+
+El sistema de alimentación incorpora un conector
+para una batería de 9 V, cuya tensión es acondicionada
+mediante la etapa de regulación del circuito electrónico.
+
+La utilización de este conector permite la conexión
+y sustitución de la batería sin modificar directamente
+el montaje electrónico.
+
+## 9. Carcasa y soportes mecánicos
+
+<div align="center">
+    <img src="./carcasa_interior.jpeg" width="550">
+    <p><i>Figura 10. Vista interior de la carcasa y
+    elementos de fijación de los soportes de los
+    módulos láser.</i></p>
+</div>
+
+La carcasa permite alojar el circuito electrónico e
+integrar los cuatro módulos láser en sus extremos
+laterales.
+
+<div align="center">
+    <img src="./sujecion.jpeg" width="500">
+    <p><i>Figura 11. Detalle del sistema de sujeción
+    de los módulos láser a la carcasa.</i></p>
+</div>
+
+Los soportes se encuentran fijados a la carcasa mediante
+uniones mecánicas constituidas por tornillos y tuercas.
+
+Esta configuración permite establecer la orientación
+de los módulos láser respecto a la superficie de
+proyección.
+
+## 10. Pulsador de activación
+
+<div align="center">
+    <img src="./pulsador_pulldown.jpeg" width="400">
+    <p><i>Figura 12. Pulsador integrado en el
+    circuito electrónico del dispositivo.</i></p>
+</div>
+
+El pulsador constituye el elemento de interacción
+entre el usuario y el sistema de control.
+
+Su accionamiento permite modificar el estado de los
+mecanismos de estimulación visual y vibrotáctil mediante
+la lógica de control implementada en el ESP32.
+
+## 11. Montaje de los motores de vibración
+
+<div align="center">
+    <img src="./motor.jpeg" width="400">
+    <p><i>Figura 13. Motor de vibración integrado
+    en una banda de sujeción y conectado mediante
+    un cable de extensión.</i></p>
+</div>
+
+El sistema de estimulación vibrotáctil incorpora dos
+motores de vibración de formato circular, posicionados
+en bandas de sujeción independientes de la carcasa
+principal del dispositivo.
+
+Los conductores de los motores se encuentran soldados
+a cables de extensión, permitiendo su posicionamiento
+en las extremidades inferiores.
+
+Las uniones eléctricas incorporan material aislante
+y los cables de extensión se conectan al circuito
+electrónico mediante conectores Dupont.
+
 ## Documentación complementaria
 
 - [Hardware](../../hardware/README.md)
