@@ -1,36 +1,35 @@
-# Documentación técnica
+# Manuales del dispositivo
 
-Este directorio reúne la documentación técnica necesaria para comprender, reproducir, operar y mantener el prototipo desFOG.
-
-Su propósito es facilitar la transferencia del desarrollo a otros equipos de trabajo, proporcionando los antecedentes técnicos y procedimientos necesarios para la reproducción del dispositivo.
+Este directorio reúne la documentación técnica necesaria para 
+comprender, ensamblar, operar y mantener el prototipo desFOG.
 
 ## Contenido del directorio
 
 | Documento | Descripción |
 | :--- | :--- |
-| [architecture.md](./architecture.md) | Arquitectura del sistema y descripción de sus subsistemas. |
-| [operation.md](./operation.md) | Principio de funcionamiento y procedimientos de operación. |
-| [safety.md](./safety.md) | Identificación de riesgos y medidas de mitigación. |
-| [maintenance.md](./maintenance.md) | Mantenimiento preventivo, identificación de fallas y conservación del dispositivo. |
-| assembly.md (pendiente) | Instrucciones de ensamblaje e integración de los componentes. |
+| [Arquitectura del sistema](./architecture.md) | Descripción de los subsistemas y su integración. |
+| Manual de ensamblaje (pendiente) | Instrucciones para la construcción e integración del dispositivo. |
+| [Manual de operación](./operation.md) | Principio de funcionamiento y procedimiento de operación. |
+| [Manual de mantenimiento](./maintenance.md) | Inspección, conservación e identificación de fallas. |
+| [Consideraciones de seguridad](./safety.md) | Identificación de riesgos y medidas de mitigación. |
 
 ## Documentación complementaria
 
-La documentación técnica se complementa con los recursos disponibles en los siguientes directorios:
-
-- [Firmware](../firmware/README.md)
 - [Hardware](../hardware/README.md)
-- [Diseño mecánico](../mechanical/README.md)
-- [Verificación y validación](../validation/README.md)
-- [Informe final](../report/README.md)
+- [Firmware](../firmware/README.md)
+- [Lista de materiales](../BOM/README.md)
+- [Pruebas experimentales](../pruebas/README.md)
+- [Registro audiovisual](../media/README.md)
 
 ## Alcance
 
-La documentación corresponde a un prototipo académico experimental y está destinada a facilitar su reproducción y evaluación técnica.
+La documentación está destinada a facilitar la reproducción 
+y evaluación técnica del prototipo desFOG.
 
-El dispositivo no cuenta con validación clínica ni certificación como dispositivo médico.
+El dispositivo corresponde a un prototipo académico experimental
+que no cuenta con validación clínica ni certificación como 
+dispositivo médico.
 
 ---
 
 [Volver al repositorio principal](../README.md)
-émico experimental y no constituye un manual de uso clínico de un dispositivo médico certificado.
