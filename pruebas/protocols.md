@@ -19,34 +19,39 @@ del sistema de estimulación visual.
 
 ## 3. Protocolos experimentales
 
-### P01 - Medición de corriente de los módulos láser
+### P01 - Medición de corriente del sistema de estimulación visual
 
 **Objetivo**
 
-Determinar la corriente eléctrica requerida por el módulo
-láser durante su funcionamiento.
+Determinar la corriente eléctrica que circula por una de las
+ramas del sistema de estimulación visual, constituida por
+dos módulos láser.
 
 **Materiales**
 
 - Circuito electrónico desFOG.
-- Módulo láser.
+- Dos módulos láser asociados a una rama del circuito.
 - Sistema de alimentación.
 - Multímetro Amprobe 37XR-A.
 
 **Procedimiento**
 
 1. Configurar el multímetro para la medición de corriente continua.
-2. Incorporar el instrumento en serie con la alimentación
-   del módulo láser, con el circuito desenergizado.
+2. Incorporar el instrumento en serie con la rama del circuito
+   que contiene los dos módulos láser, manteniendo el circuito
+   desenergizado.
 3. Energizar el circuito electrónico.
 4. Activar el sistema de estimulación visual.
-5. Registrar la corriente consumida por el módulo láser.
+5. Registrar la corriente que circula por la rama evaluada.
 6. Desenergizar el circuito antes de retirar el instrumento.
 
 **Variable evaluada**
 
-Corriente eléctrica de alimentación del módulo láser,
-expresada en miliamperios (mA).
+Corriente eléctrica de la rama del circuito correspondiente
+a dos módulos láser, expresada en miliamperios (mA).
+
+La medición no corresponde al consumo individual de cada
+módulo ni al consumo total del sistema de estimulación visual.
 
 ### P02 - Medición de la tensión de alimentación regulada
 
