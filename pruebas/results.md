@@ -7,21 +7,28 @@ multímetro digital Amprobe 37XR-A True RMS, con el
 propósito de caracterizar las condiciones de alimentación
 y consumo de los componentes del dispositivo desFOG.
 
-### P01 - Corriente de alimentación del módulo láser
+### P01 - Corriente de alimentación de los módulos láser
+
+Se realizó una medición de corriente sobre una de las
+ramas del circuito de estimulación visual, constituida
+por dos módulos láser.
 
 | Parámetro | Resultado |
 | :--- | :--- |
 | Tipo de corriente | Continua |
 | Lectura instrumental | -72,97 mA |
-| Magnitud de la corriente | 72,97 mA |
-| Instrumento | Amprobe 37XR-A |
+| Magnitud de corriente | 72,97 mA |
+| Cantidad de módulos asociados a la rama | 2 |
+| Cantidad total de módulos del dispositivo | 4 |
 
-La medición permite caracterizar la corriente eléctrica
-requerida por el módulo láser durante su funcionamiento.
+La medición permite caracterizar el consumo eléctrico
+de una de las ramas que constituyen el sistema de
+estimulación visual.
 
-Este resultado proporciona información relevante para
-dimensionar el sistema de alimentación y seleccionar
-los componentes asociados a la etapa de conmutación.
+El valor registrado corresponde a la corriente conjunta
+de los dos módulos asociados a la rama evaluada y no
+representa el consumo individual de cada módulo ni
+el consumo total del sistema de estimulación visual.
 
 ### P02 - Tensión posterior a la regulación
 
