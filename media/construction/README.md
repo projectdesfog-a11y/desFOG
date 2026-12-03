@@ -64,6 +64,83 @@ directamente las conexiones soldadas.
 Esta configuración facilita el ensamblaje, desmontaje
 y mantenimiento del sistema de estimulación vibrotáctil.
 
+## 4. Etapa de regulación de tensión
+
+La etapa de regulación tiene como propósito proporcionar
+la tensión de alimentación requerida por el circuito
+electrónico del dispositivo.
+
+<div align="center">
+    <img src="./regulador_anterior.jpeg" width="350">
+    <img src="./regulador_posterior.jpeg" width="350">
+    <p><i>Figura 5. Vistas anterior y posterior de la
+    etapa de regulación de tensión.</i></p>
+</div>
+
+La implementación incorpora componentes asociados a
+la regulación y acondicionamiento de la alimentación
+del circuito electrónico.
+
+Durante la caracterización experimental se registró
+una tensión de aproximadamente 5,14 V a la salida
+de esta etapa.
+
+Los resultados de esta medición se encuentran descritos
+en la documentación de [resultados experimentales](../../pruebas/results.md).
+
+## 5. Sistema de control y conmutación
+
+<div align="center">
+    <img src="./mosfet_botonGPIO.jpeg" width="400">
+    <p><i>Figura 6. Detalle de los componentes y conexiones
+    asociados al sistema de control y conmutación.</i></p>
+</div>
+
+El sistema de control utiliza las señales digitales
+generadas por el microcontrolador ESP32 para controlar
+las etapas de conmutación de los actuadores.
+
+La configuración de las señales de control y los pines
+GPIO utilizados se encuentra disponible en la
+[configuración del firmware](../../firmware/configuration.md).
+
+## 6. Circuito de estimulación visual
+
+<div align="center">
+    <img src="./circuito_lasers.jpeg" width="400">
+    <p><i>Figura 7. Detalle de la implementación electrónica
+    del sistema de estimulación visual.</i></p>
+</div>
+
+El sistema de estimulación visual está constituido por
+cuatro módulos láser distribuidos en dos grupos de dos
+módulos, asociados a la generación de bordes y sombras
+del patrón proyectado.
+
+Durante la caracterización eléctrica se registró una
+corriente de 72,97 mA en una de las ramas constituidas
+por dos módulos láser.
+
+## 7. Circuito de estimulación vibrotáctil
+
+<div align="center">
+    <img src="./circuito_motores.jpeg" width="600">
+    <p><i>Figura 8. Detalle de la implementación electrónica
+    del sistema de estimulación vibrotáctil.</i></p>
+</div>
+
+El sistema de estimulación vibrotáctil está constituido
+por dos motores de vibración asociados a circuitos de
+control independientes.
+
+Los motores se conectan al circuito electrónico mediante
+cables de extensión y conectores Dupont, permitiendo su
+posicionamiento separado respecto a la carcasa principal.
+
+Durante la caracterización eléctrica se registró una
+corriente de 29,29 mA en la rama de alimentación de
+uno de los motores de vibración.
+
 ## Documentación complementaria
 
 - [Hardware](../../hardware/README.md)
