@@ -1,0 +1,4 @@
+id;componente;parametro;lectura_instrumental;magnitud;unidad;instrumento
+P01;Modulo laser;Corriente individual;-72.97;72.97;mA;Amprobe 37XR-A
+P02;Etapa de regulacion;Tension de salida;5.14;5.14;V;Amprobe 37XR-A
+P03;Motor de vibracion;Corriente individual;-29.29;29.29;mA;Amprobe 37XR-A
