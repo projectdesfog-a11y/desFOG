@@ -1,39 +1,56 @@
-
 # Firmware
 
-Este directorio contiene el código fuente encargado del control del dispositivo desFOG mediante un microcontrolador ESP32.
+El firmware de desFOG se encarga del control de los mecanismos
+de estimulación visual y vibrotáctil mediante un microcontrolador
+ESP32.
 
 ## Funcionalidades
 
-- Lectura del pulsador de activación.
-- Implementación de un mecanismo antirrebote no bloqueante.
+- Lectura digital del pulsador.
+- Mecanismo de antirrebote no bloqueante de 50 ms.
 - Control de los módulos láser.
-- Control de los motores de vibración.
-- Monitorización del estado del sistema mediante comunicación serie.
+- Control de dos motores de vibración.
+- Registro de las transiciones de estado mediante comunicación serie.
 
 ## Entorno de desarrollo
 
-| Característica | Descripción |
+| Parámetro | Especificación |
 | :--- | :--- |
 | Microcontrolador | ESP32 |
+| Modelo de placa | Pendiente |
+| Entorno de desarrollo | Arduino IDE |
+| Versión de Arduino IDE | Pendiente |
+| Paquete de soporte | Arduino-ESP32 (Espressif Systems) |
+| Versión del paquete | Pendiente |
 | Lenguaje | C++ |
 | Framework | Arduino |
-| Entorno de desarrollo | Arduino IDE |
 | Bibliotecas externas | No requeridas |
+| Comunicación serie | 115200 baudios |
 
 ## Contenido del directorio
 
 | Archivo | Descripción |
 | :--- | :--- |
-| [desFOG.ino](./desFOG/desFOG.ino) | Código fuente del dispositivo. |
-| [installation.md](./installation.md) | Instrucciones de instalación y programación. |
-| [configuration.md](./configuration.md) | Configuración de GPIO, parámetros y lógica de control. |
+| [desFOG.ino](./desFOG/desFOG.ino) | Código fuente del microcontrolador. |
+| [installation.md](./installation.md) | Instrucciones de instalación, compilación y carga. |
+| [configuration.md](./configuration.md) | Configuración de GPIO y lógica de control. |
 
-## Reproducción del sistema
+## Reproducción del firmware
 
-Para programar el microcontrolador, seguir las instrucciones descritas en la [guía de instalación](./installation.md).
+1. Consultar la documentación del hardware.
+2. Configurar el entorno de desarrollo siguiendo la guía de instalación.
+3. Abrir el archivo desFOG.ino.
+4. Seleccionar la placa y el puerto de comunicación correspondientes.
+5. Compilar y cargar el firmware.
+6. Verificar las señales de control antes de conectar los actuadores.
+7. Ejecutar las pruebas funcionales correspondientes.
 
-La implementación de las conexiones eléctricas debe realizarse conforme a la [documentación del hardware](../hardware/README.md).
+## Documentación complementaria
+
+- [Hardware](../hardware/README.md)
+- [Manual de operación](../manuales/operation.md)
+- [Consideraciones de seguridad](../manuales/safety.md)
+- [Pruebas experimentales](../pruebas/README.md)
 
 ---
 
