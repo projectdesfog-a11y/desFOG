@@ -46,7 +46,7 @@ en la documentación de configuración del firmware.
 ## 3. Conexión del sistema de estimulación vibrotáctil
 
 <div align="center">
-    <img src="./conexion_motor.jpg" width="450">
+    <img src="./conexion_motor.png" width="450">
     <p><i>Figura 4. Conexión entre el circuito electrónico
     y el cableado de alimentación de los motores de
     vibración.</i></p>
