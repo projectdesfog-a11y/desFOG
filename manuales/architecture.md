@@ -32,23 +32,26 @@ documentada en:
 
 ### Sistema de estimulación visual
 
-El sistema de estimulación visual se basa en la
-proyección de referencias espaciales sobre el suelo
-mediante módulos láser.
+El sistema de estimulación visual está constituido por
+cuatro módulos láser distribuidos en dos grupos de dos
+módulos, asociados a la proyección de bordes y sombras.
 
-La proyección de patrones similares a peldaños de una
-escalera busca proporcionar referencias visuales externas
-que faciliten la iniciación y continuidad de la marcha.
+Cada grupo se encuentra asociado a una señal de control
+independiente proveniente del microcontrolador ESP32,
+permitiendo generar los elementos que constituyen el
+patrón visual proyectado sobre el suelo.
 
-### Sistema de estimulación vibrotáctil
+La combinación de bordes y sombras permite generar
+referencias visuales similares a peldaños de una escalera,
+con el propósito de proporcionar referencias espaciales
+externas orientadas a facilitar la iniciación y continuidad
+de la marcha.
 
-El sistema de estimulación vibrotáctil está compuesto
-por dos motores de vibración controlados mediante el
-microcontrolador.
+La visibilidad de los patrones proyectados depende de
+las condiciones de iluminación ambiental, tal como se
+documenta en los resultados experimentales.
 
-Su incorporación busca proporcionar estímulos
-sensoriales adicionales a los generados por el sistema
-de estimulación visual.
+[Resultados experimentales](../pruebas/results.md)
 
 ### Sistema de alimentación
 
