@@ -80,16 +80,29 @@ patrones proyectados sobre el suelo.
 
 ```mermaid
 flowchart TD
-    A[Sistema de alimentacion] --> B[ESP32]
-    A --> D[Etapa de control visual]
-    A --> E[Etapa de control vibrotactil]
-    C[Pulsador] --> B
-    B --> D
-    B --> E
-    D --> F[Modulos laser]
-    E --> G[Motores de vibracion]
-    F --> H[Estimulos visuales]
-    G --> I[Estimulos vibrotactiles]
+    A[Pulsador] --> B[ESP32]
+
+    B -->|GPIO 25| C[Control de bordes]
+    B -->|GPIO 26| D[Control de sombras]
+    B -->|GPIO 32| E[Control motor 1]
+    B -->|GPIO 33| F[Control motor 2]
+
+    C --> G[Laser 1]
+    C --> H[Laser 2]
+
+    D --> I[Laser 3]
+    D --> J[Laser 4]
+
+    E --> K[Motor de vibracion 1]
+    F --> L[Motor de vibracion 2]
+
+    G --> M[Estimulacion visual]
+    H --> M
+    I --> M
+    J --> M
+
+    K --> N[Estimulacion vibrotactil]
+    L --> N
 ```
 
 ## Principio de funcionamiento
