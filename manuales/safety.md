@@ -82,7 +82,7 @@ La integración de los componentes en un cinturón introduce consideraciones aso
 - Organizar y asegurar el cableado.
 - Inspeccionar periódicamente la integridad estructural del dispositivo.
 
-[Documentación del diseño mecánico](../mechanical/README.md)
+[Documentación del hardware](../hardware/README.md)
 
 ## 5. Seguridad del sistema de control
 
