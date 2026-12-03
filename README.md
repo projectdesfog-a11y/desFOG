@@ -24,9 +24,14 @@ desFOG corresponde a un dispositivo portátil orientado a la
 asistencia durante episodios de congelamiento de la marcha
 (Freezing of Gait, FoG) asociados a la enfermedad de Parkinson.
 
-El dispositivo incorpora mecanismos de estimulación visual y
-vibrotáctil mediante módulos láser y motores de vibración,
-respectivamente, controlados mediante un microcontrolador ESP32.
+El dispositivo incorpora mecanismos de estimulación visual
+y vibrotáctil mediante cuatro módulos láser y dos motores
+de vibración, respectivamente, controlados mediante un
+microcontrolador ESP32.
+
+Los módulos láser se distribuyen en dos grupos asociados
+a la generación de bordes y sombras, permitiendo proyectar
+referencias visuales similares a peldaños de una escalera.
 
 Los componentes se integran en un cinturón que permite al usuario
 accionar los mecanismos de estimulación mediante un pulsador.
