@@ -24,7 +24,7 @@ prototipo, sin requerir la fabricación de una PCB.
 ## 2. Unidad de control
 
 <div align="center">
-    <img src="./esp32_frontal.jpg" width="350">
+    <img src="./esp32_frontal.png" width="350">
     <p><i>Figura 2. Vista frontal de la placa de
     desarrollo ESP32.</i></p>
 </div>
@@ -35,7 +35,7 @@ pulsador y controlar las etapas de conmutación de los
 cuatro módulos láser y los dos motores de vibración.
 
 <div align="center">
-    <img src="./esp32_conexiones.jpg" width="350">
+    <img src="./esp32_conexiones.png" width="350">
     <p><i>Figura 3. Vista posterior de la placa ESP32
     y conexiones eléctricas mediante cables Dupont.</i></p>
 </div>
