@@ -57,7 +57,9 @@ espaciales externos durante la marcha.
 El siguiente registro muestra una demostración del
 funcionamiento del prototipo durante su desarrollo.
 
-[Video de funcionamiento del dispositivo](./prototipo_funcionamiento_vision_frontal.mp4)
+https://github.com/user-attachments/assets/9535054f-fcfb-4e6d-9528-93e592da7e2c
+
+[Descargar video original](./prototipo_funcionamiento_vision_frontal.mp4)
 
 ## 5. Alcance de la demostración
 
