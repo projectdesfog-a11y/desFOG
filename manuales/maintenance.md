@@ -85,7 +85,7 @@ Posteriormente, se deben repetir las pruebas funcionales asociadas al subsistema
 
 [Documentación del hardware](../hardware/README.md)
 
-[Documentación del diseño mecánico](../mechanical/README.md)
+[Documentación del hardware](../hardware/README.md)
 
 ## 6. Limpieza y almacenamiento
 
