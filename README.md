@@ -1,15 +1,14 @@
-
 <div align="center">
 
 # desFOG
 
 ### Dispositivo portátil de asistencia al congelamiento de la marcha
 
-**Universidad de Concepción**  
+Universidad de Concepción  
 Facultad de Ingeniería  
 Ingeniería Civil Biomédica
 
-Proyecto ICB · 550503 · 2026
+Proyecto ICB (550503) · 2026
 
 ![Estado](https://img.shields.io/badge/Estado-Prototipo-orange)
 ![Hardware](https://img.shields.io/badge/Hardware-ESP32-blue)
@@ -21,134 +20,102 @@ Proyecto ICB · 550503 · 2026
 
 ## Descripción del proyecto
 
-**desFOG** es un dispositivo portátil desarrollado para asistir a personas con enfermedad de Parkinson durante episodios de congelamiento de la marcha (*Freezing of Gait*, FoG), mediante la generación de estímulos visuales y vibrotáctiles.
+desFOG corresponde a un dispositivo portátil orientado a la
+asistencia durante episodios de congelamiento de la marcha
+(Freezing of Gait, FoG) asociados a la enfermedad de Parkinson.
 
-El dispositivo contempla la integración de sus componentes en un cinturón, permitiendo modificar el estado de funcionamiento del sistema mediante un pulsador accesible para el usuario.
+El dispositivo incorpora mecanismos de estimulación visual y
+vibrotáctil mediante módulos láser y motores de vibración,
+respectivamente, controlados mediante un microcontrolador ESP32.
 
-El sistema integra un microcontrolador ESP32, módulos láser para la proyección de referencias visuales sobre el suelo y motores de vibración para proporcionar estímulos vibrotáctiles.
-
-## Características principales
-
-- Diseño portátil incorporado en un cinturón.
-- Activación manual mediante un pulsador.
-- Proyección de patrones visuales similares a peldaños de una escalera.
-- Generación de estímulos vibrotáctiles.
-- Sistema de control basado en ESP32.
-- Mecanismo de antirrebote no bloqueante.
+Los componentes se integran en un cinturón que permite al usuario
+accionar los mecanismos de estimulación mediante un pulsador.
 
 ## Arquitectura del sistema
 
 ```mermaid
 flowchart TD
     A[Pulsador] --> B[ESP32]
-    B --> C[Etapa de control de láseres]
-    B --> D[Etapa de control de motores]
-    C --> E[Estímulos visuales]
-    D --> F[Estímulos vibrotáctiles]
+    B --> C[Etapa de conmutacion]
+    B --> D[Etapa de conmutacion]
+    C --> E[Modulos laser]
+    D --> F[Motores de vibracion]
+    E --> G[Estimulacion visual]
+    F --> H[Estimulacion vibrotactil]
 ```
-
-La descripción detallada de los subsistemas y su integración se encuentra disponible en la documentación de la [arquitectura del sistema](./manuales/architecture.md).
 
 ## Estructura del repositorio
 
 | Directorio | Descripción |
 | :--- | :--- |
-| [`hardware/`](./hardware/) | Diseño electrónico y mecánico, esquemáticos y especificaciones técnicas. |
-| [`firmware/`](./firmware/) | Código fuente, configuración y programación del microcontrolador. |
-| [`BOM/`](./BOM/) | Lista de materiales, componentes y costos. |
-| [`pruebas/`](./pruebas/) | Protocolos, resultados y datos de respaldo de las pruebas experimentales. |
-| [`manuales/`](./manuales/) | Documentación técnica, ensamblaje, operación, mantenimiento y seguridad. |
-| [`media/`](./media/) | Registro fotográfico y audiovisual de la construcción y funcionamiento del prototipo. |
+| [hardware](./hardware/) | Diseño electrónico, conexiones eléctricas y montaje físico. |
+| [firmware](./firmware/) | Código fuente, configuración y programación del ESP32. |
+| [BOM](./BOM/) | Listado de materiales, proveedores y costos. |
+| [pruebas](./pruebas/) | Protocolos, resultados y datos de respaldo. |
+| [manuales](./manuales/) | Instrucciones de ensamblaje, operación y seguridad. |
+| [media](./media/) | Registro fotográfico y audiovisual del prototipo. |
 
-El directorio software/ no se incorpora al repositorio debido a que el dispositivo no contempla aplicaciones, interfaces gráficas ni sistemas de procesamiento independientes del firmware implementado en el ESP32.
+El directorio software se omite debido a que el dispositivo no
+requiere aplicaciones ni programas independientes del firmware.
 
 ## Herramientas de desarrollo
 
 | Herramienta | Aplicación | Versión o modelo |
 | :--- | :--- | :--- |
-| ESP32 | Microcontrolador | Pendiente de especificar |
-| Arduino IDE | Desarrollo y programación del firmware | Pendiente de especificar |
-| Arduino-ESP32 | Paquete de soporte del microcontrolador | Pendiente de especificar |
+| ESP32 | Unidad de control | Por especificar |
+| Arduino IDE | Programación del microcontrolador | Por especificar |
+| Arduino-ESP32 | Paquete de soporte | Por especificar |
 | C++ | Lenguaje de programación | Framework Arduino |
-| Git | Control de versiones | |
-| GitHub | Alojamiento del repositorio | |
+| GitHub | Control de versiones y documentación | Plataforma web |
 
-El firmware utiliza funciones propias del framework Arduino y no requiere bibliotecas externas adicionales.
+El firmware no requiere bibliotecas externas adicionales.
 
-## Guía de reproducción del prototipo
+## Reproducción del prototipo
 
-### 1. Obtención del repositorio
+El procedimiento general de reproducción comprende las siguientes
+etapas:
 
-Descargar el contenido del repositorio mediante la opción Code > Download ZIP disponible en GitHub.
+1. Descargar el repositorio.
+2. Adquirir los componentes especificados en la lista de materiales.
+3. Implementar el circuito electrónico.
+4. Configurar el entorno de programación del ESP32.
+5. Compilar y cargar el firmware.
+6. Realizar el ensamblaje físico del dispositivo.
+7. Revisar las precauciones de seguridad.
+8. Ejecutar los protocolos de verificación experimental.
 
-Alternativamente, el repositorio puede obtenerse mediante Git:
+### Documentación de referencia
 
-```bash
-git clone https://github.com/projectdesfog-a11y/desFOG.git
-```
-
-El acceso requiere disponer de los permisos correspondientes mientras el repositorio se mantenga privado.
-
-### 2. Obtención de los materiales
-
-Consultar el [listado de materiales](./BOM/) para identificar los componentes electrónicos y mecánicos necesarios para la construcción del dispositivo.
-
-### 3. Implementación electrónica
-
-Consultar la [documentación del hardware](./hardware/) para identificar las conexiones eléctricas, características de los componentes y requerimientos de alimentación.
-
-Realizar el montaje electrónico conforme al esquemático del dispositivo.
-
-### 4. Programación del microcontrolador
-
-Configurar el entorno Arduino IDE e instalar el paquete de soporte para ESP32.
-
-Compilar y cargar el código fuente disponible en el directorio firmware/.
-
+- [Lista de materiales](./BOM/)
+- [Diseño electrónico](./hardware/)
 - [Código fuente](./firmware/desFOG/desFOG.ino)
-- [Instrucciones de instalación](./firmware/installation.md)
+- [Instalación del firmware](./firmware/installation.md)
 - [Configuración del firmware](./firmware/configuration.md)
-
-### 5. Ensamblaje del dispositivo
-
-Integrar los componentes electrónicos, ópticos y mecánicos conforme a las especificaciones de montaje del prototipo.
-
-La documentación correspondiente se encuentra en el directorio [manuales/](./manuales/).
-
-### 6. Verificación del funcionamiento
-
-Realizar las pruebas funcionales descritas en el directorio [pruebas/](./pruebas/), verificando inicialmente el comportamiento individual de los subsistemas y posteriormente su funcionamiento conjunto.
-
-### 7. Operación y mantenimiento
-
-Consultar los siguientes documentos antes de realizar las pruebas de funcionamiento:
-
-- [Manual de operación](./manuales/operation.md)
-- [Consideraciones de seguridad](./manuales/safety.md)
-- [Manual de mantenimiento](./manuales/maintenance.md)
+- [Manuales](./manuales/)
+- [Pruebas experimentales](./pruebas/)
 
 ## Equipo de desarrollo
 
-Proyecto desarrollado por estudiantes de Ingeniería Civil Biomédica de la Universidad de Concepción, en el contexto de la asignatura Proyecto ICB (550503).
+Proyecto desarrollado en el contexto de la asignatura Proyecto ICB
+(550503) de Ingeniería Civil Biomédica de la Universidad de Concepción.
 
-## Estado del desarrollo
+## Estado del desarrollo y restricciones de uso
 
 desFOG corresponde a un prototipo académico experimental.
 
-El dispositivo no cuenta con validación clínica ni certificación como dispositivo médico. Su documentación está destinada a fines académicos, de investigación y desarrollo tecnológico.
+El dispositivo no cuenta con validación clínica ni certificación
+como dispositivo médico.
 
-## Condiciones de acceso y uso
+La documentación se proporciona con fines académicos y de
+reproducibilidad del prototipo.
 
-El repositorio se mantiene bajo acceso restringido durante el desarrollo y evaluación académica del proyecto.
-
-Las condiciones de propiedad intelectual y distribución deberán establecerse conforme a los acuerdos del equipo de desarrollo y de las contrapartes involucradas, cuando corresponda.
+El repositorio se mantiene bajo acceso restringido durante
+el proceso de desarrollo y evaluación académica.
 
 ---
 
 <div align="center">
 
 **desFOG · Universidad de Concepción · 2026**
-
-</div>
 
 </div>
