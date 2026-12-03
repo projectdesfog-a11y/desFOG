@@ -43,13 +43,26 @@ cuatro módulos láser y los dos motores de vibración.
 La distribución de los pines GPIO se encuentra descrita
 en la documentación de configuración del firmware.
 
-## 3. Interconexiones eléctricas
+## 3. Conexión del sistema de estimulación vibrotáctil
 
 <div align="center">
-    <img src="./conexion_cableado.jpg" width="450">
-    <p><i>Figura 4. Interconexión del cableado externo
-    con el circuito electrónico del dispositivo.</i></p>
+    <img src="./conexion_motor.jpg" width="450">
+    <p><i>Figura 4. Conexión entre el circuito electrónico
+    y el cableado de alimentación de los motores de
+    vibración.</i></p>
 </div>
+
+Los motores de vibración se encuentran soldados a cables
+de extensión que permiten su posicionamiento separado
+respecto a la carcasa que contiene el circuito electrónico.
+
+La conexión entre estos cables y las etapas de conmutación
+del circuito se realiza mediante conectores Dupont,
+permitiendo desconectar los actuadores sin intervenir
+directamente las conexiones soldadas.
+
+Esta configuración facilita el ensamblaje, desmontaje
+y mantenimiento del sistema de estimulación vibrotáctil.
 
 ## Documentación complementaria
 
