@@ -1,4 +1,4 @@
 id,componente,parametro,cantidad_actuadores,lectura_instrumental,magnitud,unidad,instrumento
 P01,Rama de módulos láser,Corriente de rama,2,-72.97,72.97,mA,Amprobe 37XR-A
-P02,Etapa de regulación,Tensión de salida,,5.14,5.14,V,Amprobe 37XR-A
+P02,Etapa de regulación,Tensión de salida,,5.139,5.139,V,Amprobe 37XR-A
 P03,Motor de vibración,Corriente individual,1,-29.29,29.29,mA,Amprobe 37XR-A
