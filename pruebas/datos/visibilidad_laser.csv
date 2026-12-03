@@ -1,0 +1,4 @@
+id;condicion_iluminacion;visibilidad;metodo
+P04;Iluminacion solar;No visible;Observacion directa
+P04;Iluminacion artificial domiciliaria;Buena;Observacion directa
+P04;Entorno cerrado con baja iluminacion;Muy buena;Observacion directa
