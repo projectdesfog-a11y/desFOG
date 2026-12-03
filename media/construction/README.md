@@ -7,7 +7,7 @@ el prototipo desFOG.
 ## 1. Circuito electrónico
 
 <div align="center">
-    <img src="./circuito_electronico.jpg" width="450">
+    <img src="./circuito_electronico.png" width="450">
     <p><i>Figura 1. Implementación del circuito electrónico
     sobre protoboard e integración de los cuatro módulos
     láser en la carcasa del dispositivo.</i></p>
