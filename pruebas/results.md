@@ -9,6 +9,10 @@ y consumo de los componentes del dispositivo desFOG.
 
 ### P01 - Corriente de alimentación de los módulos láser
 
+El sistema de estimulación visual está constituido por
+cuatro módulos láser distribuidos en dos grupos,
+cada uno asociado a una etapa de control independiente.
+
 Se realizó una medición de corriente sobre una de las
 ramas del circuito de estimulación visual, constituida
 por dos módulos láser.
@@ -20,30 +24,51 @@ por dos módulos láser.
 | Magnitud de corriente | 72,97 mA |
 | Cantidad de módulos asociados a la rama | 2 |
 | Cantidad total de módulos del dispositivo | 4 |
+| Instrumento | Amprobe 37XR-A |
 
 La medición permite caracterizar el consumo eléctrico
 de una de las ramas que constituyen el sistema de
-estimulación visual.
+estimulación visual, proporcionando antecedentes para
+el dimensionamiento de su etapa de alimentación y
+conmutación.
 
-El valor registrado corresponde a la corriente conjunta
-de los dos módulos asociados a la rama evaluada y no
-representa el consumo individual de cada módulo ni
-el consumo total del sistema de estimulación visual.
+El valor registrado corresponde a la corriente de la
+rama evaluada, por lo que no representa el consumo
+individual de cada módulo ni el consumo total del
+sistema de estimulación visual.
 
 ### P02 - Tensión posterior a la regulación
+
+Se realizó una medición de tensión a la salida de la
+etapa de regulación del sistema de alimentación,
+con el propósito de caracterizar las condiciones
+eléctricas de alimentación del circuito.
 
 | Parámetro | Resultado |
 | :--- | :--- |
 | Tipo de tensión | Continua |
 | Tensión nominal de referencia | 5 V |
 | Tensión medida | Aproximadamente 5,14 V |
+| Desviación respecto al valor nominal | +2,8 % aprox. |
 | Instrumento | Amprobe 37XR-A |
 
-La tensión medida presenta una desviación aproximada
-del 2,8 % respecto a una referencia nominal de 5 V.
+La desviación porcentual respecto a la tensión nominal
+se determinó mediante la siguiente expresión:
+
+$$
+\delta_V = \frac{V_{medido}-V_{nominal}}{V_{nominal}}
+\times 100
+$$
+
+Considerando los valores registrados:
+
+$$
+\delta_V = \frac{5.14-5}{5}\times100 \approx 2.8\%
+$$
 
 Este resultado permite caracterizar la tensión suministrada
-por la etapa de regulación al circuito electrónico.
+por la etapa de regulación al circuito electrónico bajo
+las condiciones experimentales evaluadas.
 
 La compatibilidad de esta tensión con los componentes
 debe evaluarse considerando sus especificaciones eléctricas
@@ -51,21 +76,30 @@ y tolerancias de alimentación.
 
 ### P03 - Corriente del sistema de estimulación vibrotáctil
 
+El sistema de estimulación vibrotáctil está constituido
+por dos motores de vibración, cada uno asociado a un
+circuito de control independiente.
+
+Se realizó una medición de corriente sobre la rama de
+alimentación de uno de los motores durante su funcionamiento.
+
 | Parámetro | Resultado |
 | :--- | :--- |
 | Tipo de corriente | Continua |
 | Lectura instrumental | -29,29 mA |
-| Magnitud de la corriente | 29,29 mA |
+| Magnitud de corriente | 29,29 mA |
+| Cantidad de motores asociados a la rama | 1 |
+| Cantidad total de motores del dispositivo | 2 |
 | Instrumento | Amprobe 37XR-A |
-| Rama de alimentación evaluada | Pendiente de confirmar |
 
 La medición permite caracterizar el consumo eléctrico
-de la rama evaluada del sistema de estimulación
-vibrotáctil.
+del motor evaluado, proporcionando antecedentes para
+el dimensionamiento de su etapa de alimentación y
+conmutación.
 
-Este antecedente contribuye a la caracterización energética
-del dispositivo y al dimensionamiento de las etapas
-de alimentación y conmutación.
+El resultado corresponde a la corriente de una de las
+ramas del sistema de estimulación vibrotáctil y no
+representa el consumo conjunto de ambos motores.
 
 ## 2. Evaluación del sistema de estimulación visual
 
@@ -76,30 +110,79 @@ la visibilidad de los patrones proyectados mediante los
 módulos láser bajo diferentes condiciones de iluminación
 ambiental.
 
-| Condición experimental | Observación |
+| Condición experimental | Visibilidad observada |
 | :--- | :--- |
-| Iluminación solar | Pendiente de registrar |
-| Entorno cerrado | Pendiente de registrar |
-| Iluminación artificial domiciliaria | Pendiente de registrar |
+| Iluminación solar | Patrón no visible |
+| Iluminación artificial domiciliaria | Buena visibilidad |
+| Entorno cerrado con baja iluminación | Muy buena visibilidad |
 
-La evaluación permite identificar la influencia de las
-condiciones ambientales sobre la capacidad de distinguir
-las referencias visuales proyectadas por el dispositivo.
+### Iluminación solar
+
+Durante las pruebas realizadas bajo condiciones de
+iluminación solar no fue posible distinguir los
+patrones proyectados mediante los módulos láser.
+
+Este resultado evidencia una limitación operacional
+del sistema de estimulación visual bajo las condiciones
+de elevada iluminación ambiental evaluadas.
+
+### Iluminación artificial domiciliaria
+
+Bajo condiciones de iluminación artificial domiciliaria
+fue posible distinguir adecuadamente los patrones
+proyectados por el dispositivo.
+
+Este comportamiento evidencia una mayor visibilidad
+del sistema de estimulación visual respecto a las
+condiciones de iluminación solar evaluadas.
+
+### Entorno cerrado con baja iluminación
+
+Las pruebas realizadas en un entorno cerrado con baja
+iluminación ambiental presentaron las condiciones más
+favorables para la visualización de los patrones
+proyectados.
+
+En estas condiciones fue posible distinguir con mayor
+facilidad las referencias visuales generadas por el
+dispositivo.
+
+### Interpretación de los resultados
+
+Los resultados permiten identificar una dependencia
+entre la visibilidad de los patrones proyectados y las
+condiciones de iluminación ambiental.
+
+La disminución de la visibilidad bajo condiciones de
+elevada iluminación puede atribuirse a una reducción
+del contraste aparente entre el patrón proyectado
+y la superficie de proyección.
+
+Esta limitación proporciona una justificación técnica
+para la incorporación del sistema de estimulación
+vibrotáctil, considerando que constituye una modalidad
+sensorial alternativa cuyo funcionamiento no depende
+directamente de las condiciones de iluminación ambiental.
 
 ## 3. Resumen de resultados eléctricos
 
 | Parámetro | Magnitud medida | Unidad |
 | :--- | ---: | :--- |
-| Corriente del módulo láser | 72,97 | mA |
+| Corriente de una rama de dos módulos láser | 72,97 | mA |
 | Tensión posterior a la regulación | 5,14 aprox. | V |
-| Corriente de la rama de estimulación vibrotáctil | 29,29 | mA |
+| Corriente de una rama de un motor de vibración | 29,29 | mA |
 
 Los signos negativos registrados durante las mediciones
 de corriente corresponden al sentido de circulación
-respecto a la referencia del instrumento.
+respecto a la referencia establecida por el instrumento.
 
 Para la caracterización del consumo eléctrico se utiliza
 la magnitud de la corriente medida.
+
+Las mediciones de corriente corresponden a ramas
+específicas del circuito electrónico, por lo que
+no representan el consumo total de los subsistemas
+ni del dispositivo.
 
 ## 4. Evidencia experimental
 
@@ -109,33 +192,64 @@ se incorporan al directorio:
 
 [Registro audiovisual](../media/README.md)
 
+Los datos obtenidos durante las pruebas se encuentran
+disponibles en los siguientes archivos:
+
+- [Mediciones eléctricas](./datos/mediciones_electricas.csv)
+- [Evaluación de visibilidad](./datos/visibilidad_laser.csv)
+
+Los procedimientos experimentales se encuentran descritos en:
+
+[Protocolos experimentales](./protocols.md)
+
 ## 5. Limitaciones experimentales
 
 - Las mediciones eléctricas disponibles corresponden a
   registros puntuales de funcionamiento.
 - No se dispone de información suficiente para establecer
   la variabilidad estadística de las mediciones.
-- No se ha determinado el consumo eléctrico total del
-  dispositivo a partir de estas mediciones individuales.
+- Las mediciones de corriente corresponden a ramas
+  específicas del circuito electrónico.
+- No se determinó el consumo individual de cada módulo láser.
+- No se caracterizaron todas las ramas del circuito.
+- No se determinó el consumo eléctrico total del dispositivo.
+- No se caracterizaron los transitorios eléctricos
+  asociados a la activación de los actuadores.
 - La evaluación de los patrones visuales es cualitativa.
-- No se dispone de mediciones instrumentales de la
-  emisión óptica de los módulos láser.
+- No se realizaron mediciones instrumentales de potencia
+  óptica ni de iluminación ambiental.
 - Los resultados no constituyen una validación clínica
   del dispositivo.
 
 ## 6. Conclusiones
 
-Las pruebas experimentales permiten obtener antecedentes
-sobre las condiciones eléctricas de funcionamiento del
-prototipo y caracterizar preliminarmente sus sistemas de
-estimulación visual y vibrotáctil.
+Las pruebas experimentales permitieron caracterizar
+preliminarmente las condiciones eléctricas de alimentación
+del dispositivo desFOG y el consumo asociado a ramas
+específicas de los sistemas de estimulación visual
+y vibrotáctil.
+
+La evaluación de los patrones proyectados permitió
+identificar una limitación del sistema de estimulación
+visual bajo condiciones de iluminación solar,
+observándose un comportamiento favorable bajo
+iluminación artificial domiciliaria y en entornos
+cerrados con baja iluminación ambiental.
 
 Los resultados proporcionan información relevante para
 el dimensionamiento del sistema de alimentación, la
 selección de componentes electrónicos y la identificación
 de las limitaciones operacionales del dispositivo.
 
+Adicionalmente, los resultados respaldan desde una
+perspectiva técnica la incorporación de mecanismos
+alternativos de estimulación visual y vibrotáctil,
+sin establecer conclusiones respecto a su eficacia
+clínica en la asistencia al congelamiento de la marcha.
+
 ---
+
+[Volver al directorio de pruebas](./README.md)
 
 [Protocolos experimentales](./protocols.md)
 
