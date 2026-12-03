@@ -71,7 +71,7 @@ El diseño considera aspectos de ergonomía, accesibilidad,
 distribución de los componentes y estabilidad de los
 patrones proyectados sobre el suelo.
 
-[Documentación del diseño mecánico](../mechanical/README.md)
+[Documentación del hardware](../hardware/README.md)
 
 ## Arquitectura funcional
 
