@@ -59,7 +59,6 @@ La descripción detallada de los subsistemas y su integración se encuentra disp
 | [`pruebas/`](./pruebas/) | Protocolos, resultados y datos de respaldo de las pruebas experimentales. |
 | [`manuales/`](./manuales/) | Documentación técnica, ensamblaje, operación, mantenimiento y seguridad. |
 | [`media/`](./media/) | Registro fotográfico y audiovisual de la construcción y funcionamiento del prototipo. |
-| [`report/`](./report/) | Informe final del proyecto. |
 
 El directorio software/ no se incorpora al repositorio debido a que el dispositivo no contempla aplicaciones, interfaces gráficas ni sistemas de procesamiento independientes del firmware implementado en el ESP32.
 
