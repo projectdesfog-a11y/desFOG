@@ -281,8 +281,13 @@ eficacia clínica del dispositivo.
 
 **Estado del protocolo**
 
-Pendiente de ejecución y registro de resultados
-para la configuración actualizada del firmware.
+Verificación funcional básica realizada
+satisfactoriamente por el equipo de desarrollo.
+
+La ejecución completa del protocolo y su registro
+experimental detallado permanecen pendientes.
+
+[Resultados experimentales](./results.md)
 
 - [Código fuente](../firmware/desFOG/desFOG.ino)
 - [Configuración del firmware](../firmware/configuration.md)
@@ -300,7 +305,7 @@ permitiendo su consulta y procesamiento posterior.
 | P02 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Registro fotográfico](../media/pruebas/voltaje_regulador.jpeg) |
 | P03 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Video de medición](../media/pruebas/prueba_corriente_motor.mp4) |
 | P04 | [Evaluación de visibilidad](./datos/visibilidad_laser.csv) | [Registros fotográficos](../media/pruebas/README.md) |
-| P05 | Pendiente de registro | Pendiente de ejecución |
+| P05 | [Resultados](./results.md) | Verificación funcional básica realizada |
 
 Las mediciones eléctricas corresponden a registros
 puntuales obtenidos durante las pruebas de funcionamiento.
