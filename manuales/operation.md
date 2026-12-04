@@ -85,15 +85,29 @@ de desconexión completa del dispositivo.
 
 ## 5. Procedimiento de operación experimental
 
-1. Verificar la integridad del prototipo.
-2. Posicionar el dispositivo en un soporte de prueba.
-3. Comprobar la orientación de los módulos láser.
-4. Habilitar el sistema de alimentación.
-5. Verificar el estado inicial de los actuadores.
-6. Accionar el pulsador.
-7. Comprobar la respuesta de los mecanismos de estimulación.
-8. Accionar nuevamente el pulsador y verificar el cambio de estado.
-9. Deshabilitar el sistema de alimentación al finalizar las pruebas.
+1. Verificar la integridad física del prototipo.
+2. Comprobar las conexiones eléctricas y la fijación
+   de los componentes.
+3. Posicionar el dispositivo en un soporte de prueba
+   estable.
+4. Verificar las condiciones de seguridad óptica y
+   la orientación de los módulos láser hacia una
+   superficie de proyección no reflectante.
+5. Habilitar el sistema de alimentación.
+6. Verificar el estado inicial de los actuadores.
+7. Accionar y liberar el pulsador.
+8. Comprobar el cambio de modalidad de estimulación.
+9. Accionar nuevamente el pulsador y verificar el
+   retorno al estado anterior.
+10. Comprobar que cada pulsación genere una única
+    transición entre estados.
+11. Desconectar el sistema de alimentación al
+    finalizar las pruebas.
+
+Ante cualquier comportamiento inesperado de los
+actuadores, se debe interrumpir la alimentación
+del dispositivo y revisar las conexiones eléctricas
+y la configuración del firmware.
 
 ## 6. Consideraciones de seguridad
 
@@ -104,11 +118,40 @@ de desconexión completa del dispositivo.
 - Interrumpir el funcionamiento ante calentamiento excesivo o comportamiento irregular de los componentes.
 - Realizar las pruebas en condiciones controladas y bajo supervisión.
 
-## 7. Almacenamiento
+## 7. Limitaciones operacionales
+
+El funcionamiento del sistema de estimulación visual
+depende de las condiciones de iluminación ambiental
+y de las características de la superficie de proyección.
+
+| Condición ambiental | Visibilidad observada |
+| :--- | :--- |
+| Entorno cerrado con baja iluminación | Muy buena |
+| Iluminación artificial domiciliaria | Buena |
+| Iluminación solar | Muy reducida |
+
+La estimulación vibrotáctil constituye una modalidad
+alternativa cuyo funcionamiento no depende directamente
+de las condiciones de iluminación ambiental.
+
+El prototipo requiere el accionamiento manual del
+pulsador y no incorpora mecanismos de detección
+automática de episodios de congelamiento de la marcha.
+
+La autonomía del sistema de alimentación no ha sido
+caracterizada experimentalmente.
+
+Las pruebas realizadas no permiten establecer la
+eficacia clínica de las modalidades de estimulación.
+
+- [Resultados experimentales](../pruebas/results.md)
+- [Evidencia experimental](../media/pruebas/README.md)
+
+## 8. Almacenamiento
 
 Una vez finalizada la operación, se debe desconectar el sistema de alimentación y almacenar el dispositivo en un ambiente seco, evitando condiciones que puedan comprometer la integridad de sus componentes electrónicos y mecánicos.
 
-## 8. Alcance del manual
+## 9. Alcance del manual
 
 El presente documento describe la operación experimental del prototipo desFOG.
 
