@@ -156,7 +156,3 @@ su eficacia terapéutica.
 ---
 
 [Volver al registro audiovisual](../README.md)
-
----
-
-[Volver al registro audiovisual](../README.md)
