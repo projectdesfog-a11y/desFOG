@@ -80,17 +80,18 @@ electrónico posterior a la etapa de regulación.
 Tensión eléctrica posterior a la etapa de regulación,
 expresada en voltios (V).
 
-### P03 - Medición de corriente de los motores de vibración
+### P03 - Medición de corriente de un motor de vibración
 
 **Objetivo**
 
-Caracterizar el consumo eléctrico asociado al sistema de
-estimulación vibrotáctil.
+Caracterizar la corriente eléctrica que circula por
+la rama de alimentación de uno de los motores del
+sistema de estimulación vibrotáctil.
 
 **Materiales**
 
 - Circuito electrónico desFOG.
-- Motores de vibración.
+- Motor de vibración.
 - Sistema de alimentación.
 - Multímetro Amprobe 37XR-A.
 
@@ -98,17 +99,21 @@ estimulación vibrotáctil.
 
 1. Configurar el multímetro para la medición de corriente continua.
 2. Incorporar el instrumento en serie con la rama de
-   alimentación que se desea caracterizar, manteniendo
-   el circuito desenergizado.
+   alimentación del motor evaluado, manteniendo el
+   circuito desenergizado.
 3. Energizar el circuito electrónico.
 4. Activar el sistema de estimulación vibrotáctil.
-5. Registrar la corriente eléctrica consumida.
+5. Registrar la corriente que circula por la rama evaluada.
 6. Desenergizar el circuito antes de retirar el instrumento.
 
 **Variable evaluada**
 
-Corriente eléctrica asociada al sistema de estimulación
-vibrotáctil, expresada en miliamperios (mA).
+Corriente eléctrica de la rama de alimentación de
+un motor de vibración, expresada en miliamperios (mA).
+
+La medición corresponde exclusivamente al motor
+evaluado y no representa el consumo total del
+sistema de estimulación vibrotáctil.
 
 ### P04 - Evaluación de la visibilidad de los patrones visuales
 
@@ -127,8 +132,8 @@ condiciones de iluminación ambiental.
 
 **Condiciones experimentales**
 
-- Exposición a iluminación solar.
-- Entorno cerrado.
+- Entorno exterior con iluminación solar.
+- Entorno cerrado con baja iluminación ambiental.
 - Entorno con iluminación artificial domiciliaria.
 
 **Procedimiento**
@@ -154,7 +159,37 @@ La evaluación corresponde a una caracterización cualitativa.
 No contempla mediciones instrumentales de potencia óptica,
 irradiancia ni iluminancia.
 
-## 4. Consideraciones de seguridad
+La evaluación se realizó bajo condiciones ambientales
+representativas de distintos escenarios de funcionamiento
+del prototipo.
+
+No se controlaron instrumentalmente los niveles de
+iluminación ambiental, las características de las
+superficies de proyección ni los parámetros de exposición
+de la cámara utilizada para obtener los registros
+fotográficos.
+
+Por lo tanto, la comparación entre las condiciones
+evaluadas corresponde a una observación cualitativa
+y no a una caracterización fotométrica del sistema.
+
+## 4. Registro de datos experimentales
+
+Los resultados obtenidos durante la ejecución de los
+protocolos se encuentran almacenados en archivos CSV,
+permitiendo su consulta y procesamiento posterior.
+
+| Protocolo | Datos de respaldo | Evidencia |
+| :--- | :--- | :--- |
+| P01 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Video de medición](../media/pruebas/prueba_corriente_laser.mp4) |
+| P02 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Registro fotográfico](../media/pruebas/voltaje_regulador.jpeg) |
+| P03 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Video de medición](../media/pruebas/prueba_corriente_motor.mp4) |
+| P04 | [Evaluación de visibilidad](./datos/visibilidad_laser.csv) | [Registros fotográficos](../media/pruebas/README.md) |
+
+Las mediciones eléctricas corresponden a registros
+puntuales obtenidos durante las pruebas de funcionamiento.
+
+## 5. Consideraciones de seguridad
 
 Las mediciones eléctricas y las pruebas de funcionamiento
 deben realizarse considerando las características nominales
@@ -167,7 +202,7 @@ emisión de los módulos láser.
 
 [Consideraciones de seguridad](../manuales/safety.md)
 
-## 5. Alcance
+## 6. Alcance
 
 Los protocolos descritos corresponden a pruebas de
 caracterización y verificación técnica del prototipo.
