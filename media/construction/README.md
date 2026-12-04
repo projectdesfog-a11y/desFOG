@@ -82,8 +82,11 @@ la regulación y acondicionamiento de la alimentación
 del circuito electrónico.
 
 Durante la caracterización experimental se registró
-una tensión de aproximadamente 5,14 V a la salida
-de esta etapa.
+una tensión de 5,139 V a la salida de esta etapa.
+
+La medición permite caracterizar las condiciones de
+alimentación del circuito electrónico durante las
+pruebas realizadas.
 
 Los resultados de esta medición se encuentran descritos
 en la documentación de [resultados experimentales](../../pruebas/results.md).
@@ -118,8 +121,11 @@ módulos, asociados a la generación de bordes y sombras
 del patrón proyectado.
 
 Durante la caracterización eléctrica se registró una
-corriente de 72,97 mA en una de las ramas constituidas
-por dos módulos láser.
+lectura puntual de corriente de magnitud 72,97 mA
+en una de las ramas constituidas por dos módulos láser.
+
+Este valor no representa el consumo total del sistema
+de estimulación visual.
 
 ## 7. Circuito de estimulación vibrotáctil
 
@@ -138,8 +144,12 @@ cables de extensión y conectores Dupont, permitiendo su
 posicionamiento separado respecto a la carcasa principal.
 
 Durante la caracterización eléctrica se registró una
-corriente de 29,29 mA en la rama de alimentación de
-uno de los motores de vibración.
+lectura puntual de corriente de magnitud 29,29 mA
+en la rama de alimentación de uno de los motores
+de vibración.
+
+Este valor no representa el consumo conjunto de
+ambos motores.
 
 ## 8. Sistema de alimentación
 
