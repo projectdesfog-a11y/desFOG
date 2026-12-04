@@ -1,7 +1,7 @@
 // Definición de los pines GPIO asociados a cada componente
-const int PIN_BOTON = 27;
-const int PIN_BORDES = 25;
-const int PIN_SOMBRAS = 26;
+const int PIN_BOTON = 26;
+const int PIN_BORDES = 27;
+const int PIN_SOMBRAS = 25;
 const int PIN_MOTOR_1 = 32;
 const int PIN_MOTOR_2 = 33;
 
