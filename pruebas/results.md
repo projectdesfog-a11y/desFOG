@@ -231,6 +231,32 @@ Los procedimientos experimentales se encuentran descritos en:
 - Los resultados no constituyen una validación clínica
   del dispositivo.
 
+## P05 - Verificación funcional del firmware
+
+Se realizó una comprobación funcional del dispositivo
+posterior a la actualización de las asignaciones
+de los pines GPIO del microcontrolador ESP32.
+
+La comprobación permitió confirmar el funcionamiento
+del dispositivo con la configuración actualizada
+del firmware.
+
+La modificación de las asignaciones GPIO no requirió
+cambios en el algoritmo de control.
+
+La verificación fue realizada por un integrante
+del equipo de desarrollo.
+
+### Limitaciones
+
+La comprobación corresponde a una verificación
+funcional cualitativa. No se dispone de un registro
+cuantitativo de las transiciones de estado ni de
+una caracterización temporal del mecanismo de
+antirrebote.
+
+[Protocolo experimental P05](./protocols.md)
+
 ## 6. Conclusiones
 
 Las pruebas experimentales permitieron caracterizar
