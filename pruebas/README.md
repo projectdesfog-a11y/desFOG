@@ -43,8 +43,3 @@ en personas con enfermedad de Parkinson.
 ---
 
 [Volver al repositorio principal](../README.md)
----
-
-[Protocolos experimentales](./protocols.md)
-
-[Volver al directorio de pruebas](./README.md)
