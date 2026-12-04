@@ -1,12 +1,23 @@
 # Lista de materiales (BOM)
 
-Este directorio contiene el listado de materiales y componentes necesarios para reproducir el prototipo desFOG.
+Este directorio contiene el listado de materiales y
+componentes asociados a la construcción del prototipo
+desFOG, considerando tanto su implementación electrónica
+como su diseño mecánico.
 
-## Contenido
+## Lista de materiales
 
-La lista de materiales contempla tanto los componentes electrónicos como los elementos mecánicos utilizados en la construcción del dispositivo.
+[Descargar lista de materiales (.xlsx)](./BOM%20-%20DesFOG.xlsx)
 
-Para cada componente se registrará la siguiente información:
+La planilla se encuentra organizada en dos hojas:
+
+### Lista de materiales
+
+Contiene la información correspondiente a los componentes
+electrónicos y mecánicos considerados en la construcción
+del dispositivo.
+
+Para cada componente se incluye, según corresponda:
 
 - Nombre del componente.
 - Modelo o especificación técnica.
@@ -14,10 +25,30 @@ Para cada componente se registrará la siguiente información:
 - Proveedor.
 - Código de producto.
 - Precio unitario.
+- Costo total.
 - Fecha de cotización.
-- Enlace de compra, cuando corresponda.
+- Enlace de compra.
 
-La información se organizará en una planilla que permita identificar los componentes necesarios para la reproducción del prototipo y estimar su costo de fabricación.
+### Extras
+
+Contiene las características requeridas para la selección
+del cinturón y las bandas de sujeción utilizadas para
+el posicionamiento de los motores de vibración.
+
+## Consideraciones económicas
+
+Los costos registrados corresponden a las cotizaciones
+realizadas durante el desarrollo del proyecto.
+
+Los precios y la disponibilidad de los componentes
+pueden variar según el proveedor y la fecha de adquisición.
+
+## Documentación complementaria
+
+- [Hardware](../hardware/README.md)
+- [Registro de construcción](../media/construction/README.md)
+- [Manuales del dispositivo](../manuales/README.md)
+- [Resultados experimentales](../pruebas/results.md)
 
 ---
 
