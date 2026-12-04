@@ -41,12 +41,12 @@ accionar los mecanismos de estimulación mediante un pulsador.
 ```mermaid
 flowchart TD
     A[Pulsador] --> B[ESP32]
-    B --> C[Etapa de conmutacion]
-    B --> D[Etapa de conmutacion]
-    C --> E[Modulos laser]
-    D --> F[Motores de vibracion]
-    E --> G[Estimulacion visual]
-    F --> H[Estimulacion vibrotactil]
+    B --> C[Etapa de conmutación]
+    B --> D[Etapa de conmutación]
+    C --> E[Módulos láser]
+    D --> F[Motores de vibración]
+    E --> G[Estimulación visual]
+    F --> H[Estimulación vibrotáctil]
 ```
 
 ## Estructura del repositorio
