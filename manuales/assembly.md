@@ -57,6 +57,31 @@ Antes de comenzar el ensamblaje se debe consultar
 la documentación correspondiente al diseño electrónico,
 mecánico y al firmware del dispositivo.
 
+El ensamblaje de los componentes mecánicos debe
+realizarse considerando la distribución de los
+elementos de fijación, los soportes de los módulos
+láser y el mecanismo de accionamiento del pulsador.
+
+El siguiente diagrama permite identificar los
+componentes mecánicos y su disposición dentro
+del conjunto.
+
+<div align="center">
+    <img src="../hardware/ensamble_carcasa.jpg" width="750">
+    <p><i>Diagrama de ensamblaje mecánico del
+    dispositivo desFOG.</i></p>
+</div>
+
+La protoboard contemplada en el diseño mecánico
+presenta dimensiones de 45 × 34,5 mm.
+
+Antes de realizar el montaje se debe verificar
+la compatibilidad dimensional de los componentes
+electrónicos con el espacio disponible en la carcasa.
+
+El procedimiento de ensamblaje comprende las
+siguientes etapas:
+
 - [Documentación del hardware](../hardware/README.md)
 - [Configuración del firmware](../firmware/configuration.md)
 - [Arquitectura del sistema](./architecture.md)
@@ -75,7 +100,8 @@ verificación eléctrica.
 El diseño mecánico del dispositivo se encuentra
 disponible en formato STEP.
 
-[Modelo CAD del dispositivo](../hardware/carcasa_DesFOG.step)
+- [Modelo CAD del dispositivo](../hardware/carcasa_DesFOG.step)
+- [Diagrama de ensamblaje mecánico](../hardware/ensamble_carcasa.jpg)
 
 ### 4.1. Preparación del modelo
 
