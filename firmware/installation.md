@@ -12,16 +12,30 @@ Este documento describe el procedimiento necesario para configurar el entorno de
 
 ### Software
 
-- Arduino IDE.
-- Paquete de soporte para ESP32 de Espressif Systems.
+- Arduino IDE, versión 2.3.10.
+- Arduino-ESP32 de Espressif Systems, versión 3.3.12.
+- Configuración de placa: ESP32 Dev Module.
+
+El firmware no requiere la instalación de bibliotecas
+externas, dado que utiliza funciones propias del
+framework Arduino.
+
+Las versiones indicadas corresponden al entorno de
+desarrollo utilizado durante la programación del
+prototipo desFOG.
 
 El firmware no requiere la instalación de bibliotecas externas, dado que utiliza funciones propias del framework Arduino.
 
 ## 2. Instalación de Arduino IDE
 
-Descargar e instalar Arduino IDE desde su sitio oficial:
+Descargar e instalar Arduino IDE, versión 2.3.10,
+desde su sitio oficial:
 
 https://www.arduino.cc/en/software
+
+Se recomienda utilizar la misma versión empleada
+durante el desarrollo del prototipo para mantener
+la reproducibilidad del entorno de programación.
 
 ## 3. Configuración del ESP32
 
@@ -33,7 +47,9 @@ https://www.arduino.cc/en/software
 
 4. Ingresar al gestor de placas (Boards Manager).
 5. Buscar el paquete esp32 by Espressif Systems.
-6. Instalar el paquete correspondiente.
+6. Seleccionar e instalar la versión 3.3.12.
+7. Ingresar a Tools > Board > esp32.
+8. Seleccionar ESP32 Dev Module.
 
 ## 4. Obtención del código fuente
 
@@ -45,15 +61,18 @@ El archivo debe mantenerse dentro de un directorio denominado desFOG para garant
 
 ## 5. Programación del microcontrolador
 
-1. Conectar el ESP32 al computador mediante el cable USB.
-2. Abrir el archivo desFOG.ino desde Arduino IDE.
-3. Seleccionar el modelo de placa correspondiente.
-4. Seleccionar el puerto de comunicación asociado al ESP32.
-5. Compilar el código mediante la opción Verify.
-6. Cargar el firmware mediante la opción Upload.
-7. Verificar que el proceso de carga finalice sin errores.
+1. Mantener desconectada la alimentación de los actuadores.
+2. Conectar el ESP32 al computador mediante el cable USB.
+3. Abrir el archivo desFOG.ino desde Arduino IDE.
+4. Seleccionar la placa ESP32 Dev Module.
+5. Seleccionar el puerto de comunicación asociado al ESP32.
+6. Compilar el código mediante la opción Verify.
+7. Cargar el firmware mediante la opción Upload.
+8. Verificar que el proceso de carga finalice sin errores.
 
-Durante la programación se recomienda mantener desconectada la alimentación de los actuadores para evitar activaciones involuntarias.
+Antes de conectar los actuadores se debe verificar
+la correspondencia entre las señales de control
+del firmware y las conexiones físicas del circuito.
 
 ## 6. Monitorización del sistema
 
