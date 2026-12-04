@@ -8,7 +8,7 @@ comprender, ensamblar, operar y mantener el prototipo desFOG.
 | Documento | Descripción |
 | :--- | :--- |
 | [Arquitectura del sistema](./architecture.md) | Descripción de los subsistemas y su integración. |
-| Manual de ensamblaje (pendiente) | Instrucciones para la construcción e integración del dispositivo. |
+| [Manual de ensamblaje](./assembly.md) | Instrucciones para la fabricación, construcción, programación e integración del dispositivo. |
 | [Manual de operación](./operation.md) | Principio de funcionamiento y procedimiento de operación. |
 | [Manual de mantenimiento](./maintenance.md) | Inspección, conservación e identificación de fallas. |
 | [Consideraciones de seguridad](./safety.md) | Identificación de riesgos y medidas de mitigación. |
