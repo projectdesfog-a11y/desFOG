@@ -1,28 +1,108 @@
 # Hardware
 
-Este directorio contiene la documentación correspondiente al diseño electrónico del dispositivo desFOG, incluyendo los componentes utilizados, las interconexiones eléctricas y las etapas de control de los sistemas de estimulación visual y vibrotáctil.
+Este directorio contiene la documentación correspondiente
+al diseño electrónico y mecánico del dispositivo desFOG.
 
-## Arquitectura electrónica
+## 1. Diseño electrónico
 
-El sistema electrónico está compuesto por los siguientes subsistemas:
+El sistema electrónico está compuesto por los siguientes
+subsistemas:
 
 - Unidad de control basada en ESP32.
 - Circuito de entrada mediante pulsador.
-- Etapa de conmutación de módulos láser.
-- Etapa de control de motores de vibración.
-- Sistema de alimentación eléctrica.
+- Sistema de alimentación y regulación de tensión.
+- Etapas de conmutación de los módulos láser.
+- Etapas de control de los motores de vibración.
 
-## Documentación
+El sistema de estimulación visual está constituido por
+cuatro módulos láser distribuidos en dos grupos de dos
+módulos, asociados a la generación de bordes y sombras.
 
-En este directorio se incorporarán los siguientes recursos:
+El sistema de estimulación vibrotáctil incorpora dos
+motores de vibración asociados a circuitos de control
+independientes.
 
-- Esquemático del circuito electrónico.
-- Lista de materiales y componentes (BOM).
-- Configuración de pines GPIO.
-- Especificaciones eléctricas de los componentes.
-- Hojas de datos relevantes.
-- Fotografías del circuito implementado.
+### Documentación electrónica
 
-## Consideraciones de diseño
+| Archivo | Descripción |
+| :--- | :--- |
+| [Esquemático electrónico](./esquematico_circuito.png) | Representación del circuito electrónico del dispositivo. |
+| [Guía de conexiones del ESP32](./guia_conexiones_esp32.jpg) | Distribución de las conexiones asociadas al microcontrolador. |
+| [Configuración del firmware](../firmware/configuration.md) | Configuración de los pines GPIO y señales de control. |
+| [Lista de materiales](../BOM/README.md) | Componentes y especificaciones técnicas. |
 
-La documentación contempla los requerimientos de alimentación, corriente y tensión de operación de los componentes, además de las consideraciones de seguridad eléctrica y óptica necesarias para la reproducción del prototipo.
+### Implementación electrónica
+
+El circuito electrónico del prototipo fue implementado
+sobre protoboard, permitiendo realizar modificaciones
+durante las etapas de desarrollo y verificación
+experimental.
+
+Debido a que no se diseñó ni fabricó una placa de
+circuito impreso personalizada, los archivos Gerber
+y drill no aplican a esta versión del prototipo.
+
+## 2. Diseño mecánico
+
+El diseño mecánico contempla una carcasa destinada
+a alojar el circuito electrónico, soportes para los
+módulos láser y un sistema de integración con el
+cinturón del dispositivo.
+
+Los componentes mecánicos fueron fabricados mediante
+impresión 3D utilizando PLA.
+
+### Archivos de diseño
+
+| Archivo | Formato | Descripción |
+| :--- | :--- | :--- |
+| [carcasa_DesFOG.step](./carcasa_DesFOG.step) | STEP | Modelo tridimensional del diseño mecánico. |
+
+El archivo STEP permite consultar la geometría del
+diseño e importarla en programas CAD compatibles.
+
+## 3. Registro de construcción
+
+La documentación fotográfica de la implementación
+electrónica y mecánica se encuentra disponible en:
+
+[Registro de construcción](../media/construction/README.md)
+
+Este registro incluye fotografías del circuito,
+microcontrolador, etapas de regulación y conmutación,
+carcasa, soportes, actuadores e interconexiones
+eléctricas.
+
+## 4. Caracterización experimental
+
+Las condiciones eléctricas de funcionamiento y la
+visibilidad de los patrones proyectados fueron
+evaluadas experimentalmente durante el desarrollo
+del prototipo.
+
+- [Protocolos experimentales](../pruebas/protocols.md)
+- [Resultados experimentales](../pruebas/results.md)
+- [Evidencia experimental](../media/pruebas/README.md)
+
+## 5. Consideraciones de reproducibilidad
+
+Antes de reproducir el circuito electrónico se debe
+verificar la correspondencia entre el esquemático,
+las conexiones físicas y la configuración del firmware.
+
+## 6. Seguridad
+
+La implementación y verificación del dispositivo deben
+considerar las especificaciones nominales de los
+componentes y las precauciones de seguridad eléctrica,
+óptica y mecánica.
+
+[Consideraciones de seguridad](../manuales/safety.md)
+
+El dispositivo corresponde a un prototipo académico
+experimental que no cuenta con validación clínica
+ni certificación como dispositivo médico.
+
+---
+
+[Volver al repositorio principal](../README.md)
