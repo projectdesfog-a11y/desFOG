@@ -2,11 +2,13 @@
 
 ## 1. Objetivo
 
-Caracterizar el funcionamiento eléctrico y óptico del
-dispositivo desFOG mediante pruebas experimentales orientadas
-a verificar las condiciones de alimentación, el consumo de
-los actuadores y la visibilidad de los patrones proyectados
-bajo diferentes condiciones de iluminación ambiental.
+Caracterizar el funcionamiento eléctrico, óptico y
+funcional del dispositivo desFOG mediante pruebas
+experimentales orientadas a verificar las condiciones
+de alimentación, el consumo de los actuadores,
+la visibilidad de los patrones proyectados bajo
+diferentes condiciones de iluminación ambiental
+y el funcionamiento del sistema de control.
 
 ## 2. Instrumentación
 
@@ -173,6 +175,119 @@ Por lo tanto, la comparación entre las condiciones
 evaluadas corresponde a una observación cualitativa
 y no a una caracterización fotométrica del sistema.
 
+### P05 - Verificación funcional del firmware
+
+**Objetivo**
+
+Verificar el funcionamiento del sistema de control,
+la lectura del pulsador, el mecanismo de antirrebote
+y las transiciones entre las modalidades de
+estimulación visual y vibrotáctil.
+
+**Materiales**
+
+- Prototipo desFOG.
+- Microcontrolador ESP32.
+- Sistema de alimentación.
+- Computador con Arduino IDE.
+- Cable USB de datos.
+- Multímetro digital.
+
+**Condiciones experimentales**
+
+- Arduino IDE, versión 2.3.10.
+- Arduino-ESP32, versión 3.3.12.
+- Configuración de placa ESP32 Dev Module.
+- Monitor serie configurado a 115200 baudios.
+- Tiempo de antirrebote de 50 ms.
+- Entorno controlado de laboratorio.
+
+**Procedimiento**
+
+1. Verificar la correspondencia entre las conexiones
+   físicas y la asignación de los pines GPIO.
+2. Mantener desconectados los actuadores.
+3. Compilar y cargar el firmware en el microcontrolador.
+4. Abrir el monitor serie de Arduino IDE.
+5. Verificar el estado lógico inicial de las salidas.
+6. Accionar el pulsador y comprobar la transición
+   de las señales de control.
+7. Mantener presionado el pulsador durante al menos
+   dos segundos y verificar que no se produzcan
+   transiciones adicionales.
+8. Liberar el pulsador y comprobar que esta acción
+   no genere una transición de estado.
+9. Repetir el accionamiento del pulsador diez veces,
+   registrando las transiciones observadas.
+10. Verificar las condiciones eléctricas y la polaridad
+    de activación de las etapas de conmutación.
+11. Una vez verificadas las condiciones de seguridad,
+    conectar los actuadores con el circuito desenergizado.
+12. Comprobar la correspondencia entre los estados
+    lógicos y la activación física de los actuadores.
+13. Verificar el comportamiento del sistema durante
+    el encendido y reinicio del microcontrolador.
+14. Registrar los resultados y desconectar el sistema
+    de alimentación.
+
+**Variables evaluadas**
+
+- Estado lógico inicial de las salidas digitales.
+- Estado físico inicial de los actuadores.
+- Número de pulsaciones realizadas.
+- Número de transiciones registradas.
+- Respuesta ante pulsaciones prolongadas.
+- Correspondencia entre las señales de control y
+  la activación física de los actuadores.
+- Comportamiento durante el reinicio del sistema.
+
+**Resultados esperados**
+
+| Condición | Salidas GPIO | Láseres | Motores |
+| :--- | :---: | :---: | :---: |
+| Estado inicial | LOW | OFF | ON |
+| Primera pulsación | HIGH | ON | OFF |
+| Pulsación mantenida | Sin cambios | Sin cambios | Sin cambios |
+| Liberación del pulsador | Sin cambios | Sin cambios | Sin cambios |
+| Segunda pulsación | LOW | OFF | ON |
+| Reinicio del sistema | LOW después de setup() | OFF | ON |
+
+Los estados físicos indicados corresponden al
+comportamiento previsto del dispositivo y dependen
+de la polaridad de las etapas de conmutación.
+
+**Criterios de aceptación**
+
+- Compilación y carga del firmware sin errores.
+- Correspondencia entre los GPIO y las conexiones físicas.
+- Una transición de estado por cada pulsación válida.
+- Ausencia de transiciones adicionales durante una
+  pulsación prolongada.
+- Ausencia de transiciones durante la liberación
+  del pulsador.
+- Correspondencia entre las modalidades de estimulación
+  previstas y observadas.
+- Ausencia de activaciones ópticas involuntarias
+  durante el encendido y reinicio.
+
+**Limitaciones**
+
+La evaluación funcional del mecanismo de antirrebote
+no constituye una caracterización temporal de las
+señales eléctricas del pulsador.
+
+El presente protocolo no permite establecer la
+eficacia clínica del dispositivo.
+
+**Estado del protocolo**
+
+Pendiente de ejecución y registro de resultados
+para la configuración actualizada del firmware.
+
+- [Código fuente](../firmware/desFOG/desFOG.ino)
+- [Configuración del firmware](../firmware/configuration.md)
+- [Consideraciones de seguridad](../manuales/safety.md)
+
 ## 4. Registro de datos experimentales
 
 Los resultados obtenidos durante la ejecución de los
@@ -185,6 +300,7 @@ permitiendo su consulta y procesamiento posterior.
 | P02 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Registro fotográfico](../media/pruebas/voltaje_regulador.jpeg) |
 | P03 | [Mediciones eléctricas](./datos/mediciones_electricas.csv) | [Video de medición](../media/pruebas/prueba_corriente_motor.mp4) |
 | P04 | [Evaluación de visibilidad](./datos/visibilidad_laser.csv) | [Registros fotográficos](../media/pruebas/README.md) |
+| P05 | Pendiente de registro | Pendiente de ejecución |
 
 Las mediciones eléctricas corresponden a registros
 puntuales obtenidos durante las pruebas de funcionamiento.
