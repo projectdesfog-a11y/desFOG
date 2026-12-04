@@ -6,10 +6,11 @@ ESP32.
 
 ## Funcionalidades
 
-- Lectura digital del pulsador.
+- Lectura digital del pulsador mediante resistencia pull-up interna.
 - Mecanismo de antirrebote no bloqueante de 50 ms.
-- Control de los módulos láser.
+- Control de cuatro módulos láser distribuidos en dos grupos.
 - Control de dos motores de vibración.
+- Alternancia entre las modalidades de estimulación visual y vibrotáctil.
 - Registro de las transiciones de estado mediante comunicación serie.
 
 ## Entorno de desarrollo
@@ -38,20 +39,38 @@ ESP32.
 ## Reproducción del firmware
 
 1. Consultar la documentación del hardware.
-2. Configurar el entorno de desarrollo siguiendo la guía de instalación.
-3. Abrir el archivo desFOG.ino.
-4. Seleccionar la placa y el puerto de comunicación correspondientes.
-5. Compilar y cargar el firmware.
-6. Verificar las señales de control antes de conectar los actuadores.
-7. Ejecutar las pruebas funcionales correspondientes.
+2. Verificar la correspondencia entre las conexiones físicas
+   y la configuración de los GPIO.
+3. Configurar el entorno de desarrollo siguiendo la guía de instalación.
+4. Mantener desconectada la alimentación de los actuadores.
+5. Abrir el archivo desFOG.ino.
+6. Seleccionar la placa y el puerto de comunicación correspondientes.
+7. Compilar y cargar el firmware.
+8. Configurar el monitor serie a 115200 baudios.
+9. Verificar las señales de control antes de conectar los actuadores.
+10. Ejecutar las pruebas funcionales correspondientes.
+
+La asignación de los pines GPIO fue actualizada para
+mantener la correspondencia con la guía de conexiones
+del ESP32.
+
+Esta configuración requiere una nueva verificación
+experimental para confirmar su funcionamiento en
+el montaje físico.
+
+Los mensajes del monitor serie representan el estado
+previsto del sistema y no constituyen una medición
+directa del estado físico de los actuadores.
 
 ## Documentación complementaria
 
 - [Hardware](../hardware/README.md)
+- [Guía de conexiones del ESP32](../hardware/guia_conexiones_esp32.jpg)
+- [Arquitectura del sistema](../manuales/architecture.md)
+- [Manual de ensamblaje](../manuales/assembly.md)
 - [Manual de operación](../manuales/operation.md)
 - [Consideraciones de seguridad](../manuales/safety.md)
 - [Pruebas experimentales](../pruebas/README.md)
-
 ---
 
 [Volver al repositorio principal](../README.md)
