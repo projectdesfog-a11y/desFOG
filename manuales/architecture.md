@@ -80,10 +80,10 @@ patrones proyectados sobre el suelo.
 
 ```mermaid
 flowchart TD
-    A[Pulsador] --> B[ESP32]
+    A[Pulsador] -->|GPIO 26| B[ESP32]
 
-    B -->|GPIO 25| C[Control de bordes]
-    B -->|GPIO 26| D[Control de sombras]
+    B -->|GPIO 27| C[Control de bordes]
+    B -->|GPIO 25| D[Control de sombras]
     B -->|GPIO 32| E[Control motor 1]
     B -->|GPIO 33| F[Control motor 2]
 
@@ -104,6 +104,17 @@ flowchart TD
     K --> N[Estimulacion vibrotactil]
     L --> N
 ```
+
+El diagrama representa la arquitectura funcional del
+dispositivo y la distribución de las señales de control
+entre el microcontrolador y las etapas de estimulación.
+
+Las conexiones representadas corresponden a señales
+de control y no a conexiones directas de alimentación
+entre los GPIO y los actuadores.
+
+La implementación eléctrica se encuentra descrita en
+la documentación del hardware.
 
 ## Principio de funcionamiento
 
