@@ -73,7 +73,7 @@ enfermedad de Parkinson.
 ## Documentación complementaria
 
 - [Arquitectura del sistema](../../manuales/architecture.md)
-- [Registro de construcción](../construccion/README.md)
+- [Registro de construcción](../construction/README.md)
 - [Manual de operación](../../manuales/operation.md)
 - [Resultados experimentales](../../pruebas/results.md)
 - [Consideraciones de seguridad](../../manuales/safety.md)
