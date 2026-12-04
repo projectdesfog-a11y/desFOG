@@ -53,16 +53,48 @@ documenta en los resultados experimentales.
 
 [Resultados experimentales](../pruebas/results.md)
 
+### Sistema de estimulación vibrotáctil
+
+El sistema de estimulación vibrotáctil está constituido
+por dos motores de vibración de formato circular,
+controlados mediante señales independientes provenientes
+del microcontrolador ESP32.
+
+Los motores se encuentran integrados en bandas de
+sujeción que permiten su posicionamiento en las
+extremidades inferiores.
+
+La conexión con el circuito electrónico se realiza
+mediante cables de extensión y conectores Dupont,
+facilitando el montaje y desmontaje de los actuadores.
+
+La estimulación vibrotáctil constituye una modalidad
+sensorial alternativa a la estimulación visual, cuyo
+funcionamiento no depende directamente de las condiciones
+de iluminación ambiental.
+
+[Registro de construcción](../media/construction/README.md)
+
 ### Sistema de alimentación
 
 El sistema de alimentación proporciona la energía
 necesaria para el funcionamiento del microcontrolador
 y las etapas de estimulación.
 
-Las características eléctricas y especificaciones de
-los componentes se encuentran contempladas en:
+El prototipo incorpora una batería de 9 V y una
+etapa de regulación de tensión.
 
-[Documentación del hardware](../hardware/README.md)
+Durante la caracterización experimental se registró
+una tensión de 5,139 V a la salida de la etapa
+de regulación.
+
+Las características eléctricas de los componentes
+y los resultados de la caracterización experimental
+se encuentran disponibles en:
+
+- [Documentación del hardware](../hardware/README.md)
+- [Lista de materiales](../BOM/README.md)
+- [Resultados experimentales](../pruebas/results.md)
 
 ### Sistema mecánico
 
