@@ -12,17 +12,17 @@ ESP32.
 - Control de dos motores de vibración.
 - Alternancia entre las modalidades de estimulación visual y vibrotáctil.
 - Registro de las transiciones de estado mediante comunicación serie.
-
+- 
 ## Entorno de desarrollo
 
 | Parámetro | Especificación |
 | :--- | :--- |
 | Microcontrolador | ESP32 |
-| Modelo de placa | Pendiente |
+| Configuración de placa | ESP32 Dev Module |
 | Entorno de desarrollo | Arduino IDE |
-| Versión de Arduino IDE | Pendiente |
+| Versión de Arduino IDE | 2.3.10 |
 | Paquete de soporte | Arduino-ESP32 (Espressif Systems) |
-| Versión del paquete | Pendiente |
+| Versión del paquete | 3.3.12 |
 | Lenguaje | C++ |
 | Framework | Arduino |
 | Bibliotecas externas | No requeridas |
