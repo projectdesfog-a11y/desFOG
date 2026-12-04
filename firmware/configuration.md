@@ -6,9 +6,9 @@ El firmware del dispositivo desFOG implementa un sistema de control digital basa
 
 | Componente o subsistema | Variable | GPIO | Configuración |
 | :--- | :--- | :---: | :--- |
-| Pulsador | PIN_BOTON | 27 | INPUT_PULLUP |
-| Grupo de láseres de bordes | PIN_BORDES | 25 | OUTPUT |
-| Grupo de láseres de sombras | PIN_SOMBRAS | 26 | OUTPUT |
+| Pulsador | PIN_BOTON | 26 | INPUT_PULLUP |
+| Grupo de láseres de bordes | PIN_BORDES | 27 | OUTPUT |
+| Grupo de láseres de sombras | PIN_SOMBRAS | 25 | OUTPUT |
 | Motor de vibración 1 | PIN_MOTOR_1 | 32 | OUTPUT |
 | Motor de vibración 2 | PIN_MOTOR_2 | 33 | OUTPUT |
 
@@ -26,6 +26,18 @@ salida digital del microcontrolador.
 Los pines de salida se encuentran asociados a las etapas
 de conmutación de los actuadores y no proporcionan
 directamente su corriente de alimentación.
+
+La distribución de los pines GPIO debe corresponder
+a las conexiones físicas indicadas en la guía de
+conexiones del ESP32.
+
+La asignación de los pines puede modificarse mediante
+las constantes definidas en el código fuente, siempre
+que se mantenga la correspondencia entre el firmware
+y la implementación electrónica.
+
+- [Guía de conexiones del ESP32](../hardware/guia_conexiones_esp32.jpg)
+- [Esquemático electrónico](../hardware/esquematico_circuito.png)
 
 [Documentación del hardware](../hardware/README.md)
 
@@ -66,7 +78,7 @@ El estado del sistema se almacena mediante la variable booleana lasersEncendidos
 
 Cada pulsación válida invierte el valor de esta variable, modificando el estado lógico de las cuatro salidas digitales asociadas a los actuadores.
 
-| Estado de la variable | GPIO 25 | GPIO 26 | GPIO 32 | GPIO 33 |
+| Estado de la variable | GPIO 27 (Bordes) | GPIO 25 (Sombras) | GPIO 32 (Motor 1) | GPIO 33 (Motor 2) |
 | :---: | :---: | :---: | :---: | :---: |
 | false | LOW | LOW | LOW | LOW |
 | true | HIGH | HIGH | HIGH | HIGH |
