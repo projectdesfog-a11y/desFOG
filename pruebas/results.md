@@ -48,22 +48,21 @@ eléctricas de alimentación del circuito.
 | :--- | :--- |
 | Tipo de tensión | Continua |
 | Tensión nominal de referencia | 5 V |
-| Tensión medida | Aproximadamente 5,14 V |
-| Desviación respecto al valor nominal | +2,8 % aprox. |
+| Tensión medida | 5,139 V |
+| Desviación respecto al valor nominal | +2,78 % |
 | Instrumento | Amprobe 37XR-A |
 
 La desviación porcentual respecto a la tensión nominal
 se determinó mediante la siguiente expresión:
 
 $$
-\delta_V = \frac{V_{medido}-V_{nominal}}{V_{nominal}}
-\times 100
+\delta_V = \frac{5.139-5}{5}\times100 = 2.78\%
 $$
 
 Considerando los valores registrados:
 
 $$
-\delta_V = \frac{5.14-5}{5}\times100 \approx 2.8\%
+\delta_V = \frac{5.139-5}{5}\times100 = 2.78\%
 $$
 
 Este resultado permite caracterizar la tensión suministrada
@@ -112,15 +111,20 @@ ambiental.
 
 | Condición experimental | Visibilidad observada |
 | :--- | :--- |
-| Iluminación solar | Patrón no visible |
-| Iluminación artificial domiciliaria | Buena visibilidad |
-| Entorno cerrado con baja iluminación | Muy buena visibilidad |
+| Iluminación solar | Muy reducida |
+| Iluminación artificial domiciliaria | Buena |
+| Entorno cerrado con baja iluminación | Muy buena |
 
 ### Iluminación solar
 
 Durante las pruebas realizadas bajo condiciones de
-iluminación solar no fue posible distinguir los
-patrones proyectados mediante los módulos láser.
+iluminación solar no fue posible distinguir adecuadamente
+el patrón visual proyectado mediante los módulos láser.
+
+Si bien en el registro fotográfico se distinguen tenuemente
+algunas de las líneas proyectadas, el contraste respecto
+a la superficie de proyección resulta insuficiente para
+identificar adecuadamente el patrón completo.
 
 Este resultado evidencia una limitación operacional
 del sistema de estimulación visual bajo las condiciones
@@ -169,8 +173,14 @@ directamente de las condiciones de iluminación ambiental.
 | Parámetro | Magnitud medida | Unidad |
 | :--- | ---: | :--- |
 | Corriente de una rama de dos módulos láser | 72,97 | mA |
-| Tensión posterior a la regulación | 5,14 aprox. | V |
+| Tensión posterior a la regulación | 5,139 | V |
 | Corriente de una rama de un motor de vibración | 29,29 | mA |
+
+Las magnitudes de corriente registradas corresponden
+a lecturas puntuales obtenidas durante las pruebas
+de funcionamiento, por lo que no representan valores
+promedio ni una caracterización temporal del consumo
+eléctrico de los actuadores.
 
 Los signos negativos registrados durante las mediciones
 de corriente corresponden al sentido de circulación
@@ -190,7 +200,7 @@ Los registros fotográficos y audiovisuales correspondientes
 a las mediciones eléctricas y pruebas de funcionamiento
 se incorporan al directorio:
 
-[Registro audiovisual](../media/README.md)
+[Registro de evidencia experimental](../media/pruebas/README.md)
 
 Los datos obtenidos durante las pruebas se encuentran
 disponibles en los siguientes archivos:
@@ -249,8 +259,6 @@ clínica en la asistencia al congelamiento de la marcha.
 
 ---
 
-[Volver al directorio de pruebas](./README.md)
-
-[Protocolos experimentales](./protocols.md)
+---
 
 [Volver al directorio de pruebas](./README.md)
