@@ -57,6 +57,7 @@ impresión 3D utilizando PLA.
 | Archivo | Formato | Descripción |
 | :--- | :--- | :--- |
 | [carcasa_DesFOG.step](./carcasa_DesFOG.step) | STEP | Modelo tridimensional del diseño mecánico. |
+| [ensamble_carcasa.jpg](./ensamble_carcasa.jpg) | JPG | Diagrama de ensamblaje e identificación de los componentes mecánicos del dispositivo. |
 
 El archivo STEP permite consultar la geometría del
 diseño e importarla en programas CAD compatibles.
@@ -72,6 +73,23 @@ Este registro incluye fotografías del circuito,
 microcontrolador, etapas de regulación y conmutación,
 carcasa, soportes, actuadores e interconexiones
 eléctricas.
+
+### Ensamblaje mecánico
+
+El diagrama de ensamblaje presenta la distribución
+de los componentes mecánicos, los elementos de
+fijación, el mecanismo de accionamiento del pulsador
+y la integración de la carcasa con el cinturón.
+
+<div align="center">
+    <img src="./ensamble_carcasa.jpg" width="750">
+    <p><i>Figura 1. Diagrama de ensamblaje mecánico
+    del dispositivo desFOG.</i></p>
+</div>
+
+El procedimiento de fabricación e integración de
+los componentes se encuentra descrito en el
+[manual de ensamblaje](../manuales/assembly.md).
 
 ## 4. Caracterización experimental
 
