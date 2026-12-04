@@ -46,11 +46,40 @@ Su activación se encuentra regulada mediante el sistema de control implementado
 
 ### Control mediante pulsador
 
-Cada pulsación válida modifica el estado lógico del sistema, permitiendo controlar los mecanismos de estimulación.
+El pulsador se encuentra conectado al GPIO 26 del
+microcontrolador ESP32, configurado mediante la
+resistencia pull-up interna.
 
-El firmware incorpora un mecanismo de antirrebote que evita la interpretación de una única pulsación física como múltiples eventos de activación.
+El firmware incorpora un mecanismo de antirrebote
+no bloqueante de 50 ms, evitando que las fluctuaciones
+eléctricas asociadas al accionamiento mecánico del
+pulsador sean interpretadas como múltiples pulsaciones.
 
-La lógica de control se encuentra descrita en:
+Cada pulsación válida modifica el estado lógico del
+sistema, permitiendo alternar entre las modalidades
+de estimulación visual y vibrotáctil.
+
+El comportamiento previsto del dispositivo se
+describe en la siguiente tabla:
+
+| Evento | Módulos láser | Motores de vibración |
+| :--- | :---: | :---: |
+| Estado inicial | Desactivados | Activados |
+| Primera pulsación | Activados | Desactivados |
+| Segunda pulsación | Desactivados | Activados |
+| Pulsaciones posteriores | Alternancia | Alternancia |
+
+La activación física de los actuadores depende de
+la polaridad de sus respectivas etapas de conmutación.
+
+Los estados descritos corresponden al comportamiento
+previsto por la lógica de control y deben verificarse
+experimentalmente con la configuración definitiva
+del hardware.
+
+El pulsador permite alternar entre las modalidades
+de estimulación, pero no constituye un mecanismo
+de desconexión completa del dispositivo.
 
 [Configuración del firmware](../firmware/configuration.md)
 
