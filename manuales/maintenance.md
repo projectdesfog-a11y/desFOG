@@ -12,10 +12,21 @@ El mantenimiento preventivo considera la inspección de los componentes y conexi
 
 - Verificar la integridad de las conexiones eléctricas.
 - Inspeccionar el estado de los conductores y sus elementos de aislamiento.
-- Identificar posibles conexiones sueltas.
+- Identificar posibles conexiones sueltas en la protoboard.
+- Verificar la fijación de los conectores Dupont.
 - Verificar la ausencia de signos de sobrecalentamiento.
 - Comprobar el funcionamiento del pulsador.
-- Inspeccionar el estado del sistema de alimentación.
+- Inspeccionar el estado de la batería de 9 V y su conector.
+- Verificar las condiciones de alimentación a la salida de la etapa de regulación.
+
+Debido a que el circuito electrónico se encuentra
+implementado sobre protoboard, las conexiones pueden
+desplazarse o desprenderse como consecuencia de
+movimientos, vibraciones o intervenciones sobre
+el dispositivo.
+
+Por este motivo, se debe verificar la integridad
+del montaje antes de cada sesión experimental.
 
 ### Componentes ópticos
 
@@ -37,9 +48,19 @@ Los procedimientos de inspección y ajuste deben realizarse con los módulos lá
 ### Sistema de estimulación vibrotáctil
 
 - Verificar la fijación de los motores de vibración.
-- Inspeccionar sus conexiones eléctricas.
+- Inspeccionar el estado de las bandas de sujeción.
+- Verificar la integridad de los cables de extensión.
+- Inspeccionar las uniones soldadas entre los motores y los cables.
+- Comprobar el estado del aislamiento de las uniones eléctricas.
+- Verificar las conexiones mediante conectores Dupont.
 - Identificar posibles ruidos o comportamientos irregulares.
-- Comprobar su respuesta durante las transiciones de estado del sistema.
+- Comprobar la respuesta de ambos motores durante las transiciones de estado del sistema.
+
+Se debe evitar la aplicación de esfuerzos mecánicos
+directamente sobre las uniones soldadas y los
+conductores de los motores de vibración.
+
+[Registro de construcción](../media/construction/README.md)
 
 ## 3. Identificación de fallas
 
@@ -54,6 +75,10 @@ La siguiente tabla presenta posibles fallas asociadas al funcionamiento del disp
 | El patrón proyectado presenta deformaciones | Desplazamiento de los módulos láser | Inspeccionar los soportes y la orientación de los módulos. |
 | Se producen reinicios inesperados | Inestabilidad de la alimentación o transitorios eléctricos | Verificar la estabilidad de las tensiones de alimentación. |
 | Los componentes presentan calentamiento excesivo | Sobrecorriente o condiciones de operación inadecuadas | Desconectar la alimentación e inspeccionar el circuito. |
+| El patrón visual presenta baja visibilidad | Elevada iluminación ambiental o características de la superficie de proyección | Evaluar las condiciones ambientales sin modificar la potencia de emisión de los módulos láser. |
+| Uno de los motores no se activa | Desconexión del cable de extensión o deterioro de una unión soldada | Inspeccionar las conexiones con el circuito desenergizado. |
+| Los actuadores presentan un funcionamiento intermitente | Conexiones deficientes en la protoboard | Desconectar la alimentación y verificar la fijación de los componentes y conductores. |
+| Los actuadores no responden según la modalidad seleccionada | Incompatibilidad entre las conexiones físicas, la configuración de los GPIO o la polaridad de conmutación | Contrastar el firmware con la documentación electrónica y verificar su funcionamiento en banco. |
 
 Estas fallas corresponden a situaciones potenciales y no necesariamente a fallas observadas durante el desarrollo del prototipo.
 
@@ -83,9 +108,8 @@ La sustitución de componentes por modelos diferentes requiere verificar su comp
 
 Posteriormente, se deben repetir las pruebas funcionales asociadas al subsistema intervenido.
 
-[Documentación del hardware](../hardware/README.md)
-
-[Documentación del hardware](../hardware/README.md)
+- [Documentación del hardware](../hardware/README.md)
+- [Lista de materiales](../BOM/README.md)
 
 ## 6. Limpieza y almacenamiento
 
@@ -94,6 +118,13 @@ La limpieza del dispositivo debe realizarse con el sistema de alimentación desc
 Se debe evitar el contacto de líquidos con los componentes electrónicos y ópticos, así como la exposición prolongada a condiciones ambientales que puedan comprometer su integridad.
 
 El dispositivo debe almacenarse en un ambiente seco, procurando evitar deformaciones del cinturón y desplazamientos de los componentes.
+
+Durante períodos prolongados de almacenamiento,
+se recomienda retirar la batería del dispositivo.
+
+Los cables de extensión de los motores deben
+almacenarse evitando dobleces pronunciados y
+esfuerzos sobre las conexiones soldadas.
 
 ## 7. Frecuencia de inspección
 
